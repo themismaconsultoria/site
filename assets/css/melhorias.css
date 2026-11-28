@@ -208,3 +208,12 @@ main > section.py-24 details .faq-content { color: var(--ts-muted) !important; f
 
 /* ícone do quadro de Confidencialidade em dourado */
 #contato .bg-amber-500 { background: rgba(227, 189, 106, .1) !important; border: 1px solid var(--ts-line); color: var(--ts-gold) !important; }
+
+/* ---------- Imagens do tema na capa e na Diretoria Técnica ---------- */
+.hx-photo img { aspect-ratio: 1086 / 1448; object-fit: cover; }
+.hx-photo, .ts-photo { box-shadow: 0 0 60px rgba(212, 160, 60, .14); border-radius: 18px; }
+.ts-photo img { object-position: center; }
+@media (max-width: 640px) {
+    .hx-photo img { aspect-ratio: 4 / 3.6; object-position: center 62%; }
+    .ts-photo img { aspect-ratio: 4 / 3.8; object-position: center 45%; }
+}
