@@ -174,9 +174,6 @@ section .container{max-width:1240px}
 section [class*="rounded-3xl"]{border-radius:16px}
 section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd79!important}
 #contato button[type="submit"]{background:linear-gradient(110deg,#e5c586,#b88d46)!important;color:#111!important}
-#contato button:disabled{opacity:.6;cursor:wait}
-#form-success:not([hidden]){background:#172b20!important;color:#b8e8c8!important}
-#form-error:not([hidden]){background:#321b1b!important;color:#ffc5c5!important}
 #inicio+div{background:linear-gradient(100deg,#17130d,#292116)!important;border-block:1px solid #59482e}
 #inicio+div p{color:#e7ca91!important}
 @media(max-width:640px){header .container{padding:12px 16px}header a>div:first-child{width:48px;height:48px}header a span:first-child{font-size:1.15rem}header a span:last-child{letter-spacing:.12em;font-size:9px}section:not(#inicio){padding-top:64px!important;padding-bottom:64px!important}#inicio{min-height:auto;padding-top:130px!important;padding-bottom:64px!important}#inicio .container{gap:28px}#inicio a{width:100%;justify-content:center;text-align:center}section h2{font-size:2rem!important}#inicio+div .grid{gap:18px}}
@@ -783,7 +780,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                         </div>
                     </div>
 
-                    <form id="contact-form" action="https://formsubmit.co/ajax/contato@themisconsultoriaforense.com.br" method="POST" class="grid lg:grid-cols-2 gap-6">
+                    <form id="contact-form" action="https://formsubmit.co/contato@themisconsultoriaforense.com.br" method="POST" class="grid lg:grid-cols-2 gap-6">
                         <input type="hidden" name="_subject" value="Novo Contato pelo Site Themis M.A!">
                         <input type="hidden" name="_template" value="table">
                         <input type="hidden" name="_captcha" value="false">
@@ -840,14 +837,6 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                             </p>
                         </div>
                     </form>
-
-                    <div id="form-success" role="status" hidden class="mt-6 p-5 bg-green-50/80 text-green-700 rounded-2xl text-center font-medium border border-green-200 backdrop-blur-sm flex items-center justify-center gap-3">
-                        <svg class="w-5 h-5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#check-circle-2"></use></svg> Solicitação enviada com sucesso. A nossa equipe técnica entrará em contato.
-                    </div>
-
-                    <div id="form-error" role="alert" hidden class="mt-6 p-5 bg-red-50/80 text-red-700 rounded-2xl text-center font-medium border border-red-200 backdrop-blur-sm">
-                        Não foi possível enviar a solicitação neste momento. Tente novamente ou entre em contato pelo WhatsApp.
-                    </div>
                 </div>
             </div>
         </div>
@@ -911,44 +900,6 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             });
         });
 
-        const form = document.getElementById('contact-form');
-        const success = document.getElementById('form-success');
-        const error = document.getElementById('form-error');
-
-        if (form) {
-            form.addEventListener('submit', async function(event) {
-                event.preventDefault();
-
-                const submit = form.querySelector('button[type=submit]');
-                if (submit.disabled) return;
-                submit.disabled = true;
-                success.hidden = true;
-                error.hidden = true;
-                const formData = new FormData(form);
-
-                try {
-                    const response = await fetch(form.action, {
-                        method: 'POST',
-                        body: formData,
-                        headers: { 'Accept': 'application/json' },
-                        signal: AbortSignal.timeout(15000)
-                    });
-
-                    const result = await response.json();
-                    if (response.ok && (result.success === true || result.success === "true")) {
-                        form.reset();
-                        if (success) success.hidden = false;
-                        if (error) error.hidden = true;
-                    } else {
-                        if (error) error.hidden = false;
-                        if (success) success.hidden = true;
-                    }
-                } catch (e) {
-                    if (error) error.hidden = false;
-                    if (success) success.hidden = true;
-                } finally { submit.disabled = false; }
-            });
-        }
     </script>
 </body>
 </html>
