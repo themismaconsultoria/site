@@ -179,6 +179,20 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 @media(max-width:640px){header .container{padding:12px 16px}header a>div:first-child{width:48px;height:48px}header a span:first-child{font-size:1.15rem}header a span:last-child{letter-spacing:.12em;font-size:9px}section:not(#inicio){padding-top:64px!important;padding-bottom:64px!important}#inicio{min-height:auto;padding-top:130px!important;padding-bottom:64px!important}#inicio .container{gap:28px}#inicio a{width:100%;justify-content:center;text-align:center}section h2{font-size:2rem!important}#inicio+div .grid{gap:18px}}
 </style>
     <link rel="stylesheet" href="/assets/css/themis.css">
+    <style>
+        #inicio.hero-banner { display: block; padding: 108px 24px 28px !important; }
+        #inicio .hero-banner-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+        .hero-banner-image { display: block; width: min(100%, 1320px); height: auto; margin: 0 auto; border: 1px solid #7d612f; border-radius: 14px; }
+        .hero-banner-actions { display: flex; justify-content: center; gap: 14px; margin: 16px auto 0; }
+        #inicio .hero-banner-actions a { display: block; width: auto; padding: 12px 20px; border: 1px solid #957744; border-radius: 10px; color: #ecdfc5; font-weight: 650; text-align: center; }
+        #inicio .hero-banner-actions .hero-banner-primary { background: linear-gradient(100deg, #e6c584, #af833d); color: #171107; }
+        @media (max-width: 640px) {
+            #inicio.hero-banner { padding: 86px 12px 18px !important; }
+            .hero-banner-image { border-radius: 8px; }
+            .hero-banner-actions { display: grid; gap: 8px; margin-top: 12px; }
+            #inicio .hero-banner-actions a { padding: 10px 12px; font-size: .85rem; }
+        }
+    </style>
 </head>
 
 <body class="bg-[#F8F9FA] text-slate-800 selection:bg-amber-200 selection:text-amber-900">
@@ -221,61 +235,16 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     </header>
 
     <main>
-    <!-- Hero Section -->
-    <section id="inicio" tabindex="-1" class="relative pt-36 pb-20 lg:pt-52 lg:pb-32 overflow-hidden">
-        <div class="absolute inset-0 -z-10 bg-gradient-to-b from-slate-50 to-slate-100">
-            <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-amber-100/40 rounded-full blur-[120px] mix-blend-multiply"></div>
-            <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-amber-500/10 rounded-full blur-[100px] mix-blend-multiply"></div>
-        </div>
-
-        <div class="container mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
-            <div class="relative z-10">
-                <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-50 text-amber-700 text-[10px] font-bold uppercase tracking-widest mb-8 border border-amber-200/60 shadow-sm">
-                    <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-                    Atendimento Especializado
-                </span>
-
-                <h1 class="text-5xl lg:text-7xl mb-8 leading-[1.1] text-slate-900">
-                    A força de uma tese começa na <span class="gradient-text italic font-bold">precisão da prova.</span>
-                </h1>
-
-                <div class="mb-6">
-                    <p class="text-amber-600 uppercase tracking-[0.25em] text-xs font-bold mb-3">
-                        Inteligência Forense para Casos de Alta Complexidade
-                    </p>
-                    <p class="text-slate-600 text-lg leading-relaxed max-w-2xl font-light">
-                        Auditoria estratégica, revisão técnica de litígios complexos, cálculos especializados e estruturação probatória para advocacia de alto desempenho.
-                    </p>
-                </div>
-
-                <p class="text-lg lg:text-xl text-slate-600 mb-10 max-w-xl leading-relaxed font-light">
-                    Parceira estratégica exclusiva para advogados e escritórios de advocacia. Transformamos dados complexos em análises fundamentadas para apoiar decisões estratégicas.
-                </p>
-
-                <div class="flex flex-wrap gap-5">
-                    <a href="#contato" class="px-8 py-4 bg-slate-900 text-white rounded-xl font-bold hover:bg-amber-600 transition-all shadow-xl shadow-slate-900/20 hover:shadow-amber-600/30 flex items-center gap-3 group">
-                        Solicitar Auditoria Estratégica <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"></use></svg>
-                    </a>
-                    <a href="#especialidades" class="px-8 py-4 bg-white border border-slate-200 text-slate-700 rounded-xl font-bold hover:border-amber-500 hover:text-amber-600 transition-all shadow-sm">
-                        Ver Áreas de Atuação
-                    </a>
-                </div>
-            </div>
-
-            <div class="relative hero-image float-animation">
-                <div class="absolute -inset-4 bg-gradient-to-tr from-amber-200 to-amber-50 rounded-[2rem] transform rotate-3 opacity-60"></div>
-                <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] group">
-                    <img src="/assets/img/consultoria-forense-hero.jpg" alt="Consultoria Forense" width="1080" height="1080" fetchpriority="high" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
-                    <div class="absolute hero-caption text-white">
-                        <div class="flex items-center gap-3 mb-3">
-                            <div class="w-8 h-px bg-amber-500"></div>
-                            <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Rigor técnico</p>
-                        </div>
-                        <p class="text-3xl font-serif text-white">Atuação Multidisciplinar</p>
-                    </div>
-                </div>
-            </div>
+    <section id="inicio" class="hero-banner" tabindex="-1" aria-labelledby="hero-title">
+        <h1 id="hero-title" class="hero-banner-title">A força de uma tese começa na precisão da prova.</h1>
+        <img class="hero-banner-image" src="/assets/img/themis-banner.webp"
+             srcset="/assets/img/themis-banner-mobile.webp 886w, /assets/img/themis-banner.webp 1774w"
+             sizes="(max-width: 640px) calc(100vw - 24px), (max-width: 1368px) calc(100vw - 48px), 1320px"
+             width="1774" height="887" fetchpriority="high"
+             alt="THEMIS M.A Consultoria Forense. Auditoria forense, inteligência probatória, cálculos especializados e estratégia recursal. Suporte técnico exclusivo para advogados e escritórios de advocacia. Atuação nacional com sigilo técnico e estratégico.">
+        <div class="hero-banner-actions">
+            <a class="hero-banner-primary" href="#contato">Solicitar Auditoria Estratégica</a>
+            <a href="#especialidades">Ver Áreas de Atuação</a>
         </div>
     </section>
 
