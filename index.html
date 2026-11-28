@@ -193,6 +193,22 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             #inicio .hero-banner-actions a { padding: 10px 12px; font-size: .85rem; }
         }
     </style>
+    <style>
+        #inicio.hero-banner { padding: 89px 0 0 !important; background: #100e0c !important; }
+        .hero-banner-image { width: 100%; border: 0; border-radius: 0; mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 88%, transparent); }
+        .hero-banner-actions { position: relative; margin: -17px auto 0; padding: 0 20px 30px; }
+        .banner-intro { width: min(calc(100% - 48px), 900px); margin: 0 auto; padding: 25px 0 40px; border-top: 1px solid #423521; text-align: center; }
+        #inicio .banner-intro h2 { margin: 0 0 13px; color: #e5bf7d; font-size: clamp(1.55rem, 3vw, 2.3rem); line-height: 1.18; }
+        .banner-intro p { margin: 11px auto 0; max-width: 74ch; color: #e0d5c5; line-height: 1.6; }
+        @media (max-width: 640px) {
+            #inicio.hero-banner { padding: 72px 0 0 !important; }
+            .hero-banner-image { mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 89%, transparent); }
+            .hero-banner-actions { margin-top: 0; padding-bottom: 20px; }
+            .banner-intro { width: calc(100% - 36px); padding: 18px 0 26px; text-align: left; }
+            #inicio .banner-intro h2 { font-size: 1.55rem !important; }
+            .banner-intro p { font-size: .95rem; }
+        }
+    </style>
 </head>
 
 <body class="bg-[#F8F9FA] text-slate-800 selection:bg-amber-200 selection:text-amber-900">
@@ -239,12 +255,17 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         <h1 id="hero-title" class="hero-banner-title">A força de uma tese começa na precisão da prova.</h1>
         <img class="hero-banner-image" src="/assets/img/themis-banner.webp"
              srcset="/assets/img/themis-banner-mobile.webp 886w, /assets/img/themis-banner.webp 1774w"
-             sizes="(max-width: 640px) calc(100vw - 24px), (max-width: 1368px) calc(100vw - 48px), 1320px"
+             sizes="100vw"
              width="1774" height="887" fetchpriority="high"
              alt="THEMIS M.A Consultoria Forense. Auditoria forense, inteligência probatória, cálculos especializados e estratégia recursal. Suporte técnico exclusivo para advogados e escritórios de advocacia. Atuação nacional com sigilo técnico e estratégico.">
         <div class="hero-banner-actions">
             <a class="hero-banner-primary" href="#contato">Solicitar Auditoria Estratégica</a>
             <a href="#especialidades">Ver Áreas de Atuação</a>
+        </div>
+        <div class="banner-intro">
+            <h2>Inteligência Forense para Casos de Alta Complexidade</h2>
+            <p>Auditoria estratégica, revisão técnica de litígios complexos, cálculos especializados e estruturação probatória para advocacia de alto desempenho.</p>
+            <p>Parceira estratégica exclusiva para advogados e escritórios de advocacia. Transformamos dados complexos em análises fundamentadas para apoiar decisões estratégicas.</p>
         </div>
     </section>
 
