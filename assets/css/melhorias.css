@@ -217,3 +217,18 @@ main > section.py-24 details .faq-content { color: var(--ts-muted) !important; f
     .hx-photo img { aspect-ratio: 4 / 3.6; object-position: center 62%; }
     .ts-photo img { aspect-ratio: 4 / 3.8; object-position: center 45%; }
 }
+
+/* Campo "Área de interesse": fundo sólido na lista de opções (texto claro sobre fundo escuro)
+   e espaço para a seta não cobrir o texto */
+#contato select#field-area-de-interesse {
+    background-color: #120d07 !important;
+    color: #f4efe5 !important;
+    padding-right: 3.25rem !important;
+    text-overflow: ellipsis;
+}
+#contato select option {
+    background-color: #120d07;
+    color: #f4efe5;
+}
+#contato select option:disabled { color: #9d9384; }
+#contato select#field-area-de-interesse:invalid { color: #b9ad97 !important; }
