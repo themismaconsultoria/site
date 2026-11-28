@@ -142,6 +142,8 @@ footer { background: linear-gradient(180deg, transparent, #070503 60%) !importan
 header { background: rgba(8, 6, 3, .86) !important; backdrop-filter: blur(10px); border-bottom-color: rgba(227,189,106,.18) !important; }
 
 @media (max-width: 640px) {
+    /* celular: artes próximas umas das outras, sem sobreposição */
+    main section.institutional-art-section:not(#_) { padding-top: 6px !important; padding-bottom: 6px !important; }
     main > section.py-24:not(#_) { padding-top: 3rem !important; padding-bottom: 3rem !important; }
     #contato .lg\:w-2\/5 { border-right: 0; border-bottom: 1px solid rgba(227, 189, 106, .25); }
 }
