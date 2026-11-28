@@ -195,7 +195,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     </style>
     <style>
         #inicio.hero-banner { padding: 89px 0 0 !important; background: #100e0c !important; }
-        .hero-banner-image { width: 100%; border: 0; border-radius: 0; mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 88%, transparent); }
+        .hero-banner-image { width: min(100%, 1440px); border: 0; border-radius: 0; mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 88%, transparent); }
         .hero-banner-actions { position: relative; margin: -17px auto 0; padding: 0 20px 30px; }
         .banner-intro { width: min(calc(100% - 48px), 900px); margin: 0 auto; padding: 25px 0 40px; border-top: 1px solid #423521; text-align: center; }
         #inicio .banner-intro h2 { margin: 0 0 13px; color: #e5bf7d; font-size: clamp(1.55rem, 3vw, 2.3rem); line-height: 1.18; }
@@ -207,6 +207,24 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             .banner-intro { width: calc(100% - 36px); padding: 18px 0 26px; text-align: left; }
             #inicio .banner-intro h2 { font-size: 1.55rem !important; }
             .banner-intro p { font-size: .95rem; }
+        }
+
+        .diretoria-retrato img {
+            position: absolute;
+            top: -3%;
+            left: -7%;
+            width: 285%;
+            height: 106%;
+            max-width: none;
+            object-fit: cover;
+            object-position: left 13%;
+        }
+        .diretoria-retrato > div {
+            background: linear-gradient(90deg, transparent 75%, #1b1b1b);
+            pointer-events: none;
+        }
+        @media (max-width: 767px) {
+            .diretoria-retrato > div { background: linear-gradient(0deg, #1b1b1b, transparent 14%); }
         }
     </style>
 </head>
@@ -255,7 +273,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         <h1 id="hero-title" class="hero-banner-title">A força de uma tese começa na precisão da prova.</h1>
         <img class="hero-banner-image" src="/assets/img/themis-banner.webp"
              srcset="/assets/img/themis-banner-mobile.webp 886w, /assets/img/themis-banner.webp 1774w"
-             sizes="100vw"
+             sizes="(max-width: 1440px) 100vw, 1440px"
              width="1774" height="887" fetchpriority="high"
              alt="THEMIS M.A Consultoria Forense. Auditoria forense, inteligência probatória, cálculos especializados e estratégia recursal. Suporte técnico exclusivo para advogados e escritórios de advocacia. Atuação nacional com sigilo técnico e estratégico.">
         <div class="hero-banner-actions">
@@ -568,8 +586,8 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     <section id="autoridade" class="py-24 bg-white border-b border-slate-100">
         <div class="container mx-auto px-6 max-w-6xl">
             <div class="bg-slate-50 rounded-[3rem] shadow-lg border border-slate-100 overflow-hidden flex flex-col md:flex-row items-center">
-                <div class="w-full md:w-2/5 aspect-[4/5] md:aspect-auto md:h-auto self-stretch relative">
-                    <img src="/assets/img/especialista-responsavel.jpg" alt="Especialista Responsável" width="800" height="1198" loading="lazy" decoding="async" class="w-full h-full object-cover object-[center_10%] md:object-center">
+                <div class="w-full md:w-2/5 aspect-[4/5] md:aspect-auto md:h-auto self-stretch relative overflow-hidden diretoria-retrato">
+                    <img src="/assets/img/diretoria-tecnica.webp" alt="Retrato da especialista responsável pela Diretoria Técnica" width="1360" height="762" loading="lazy" decoding="async">
                     <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-slate-900/80 via-slate-900/20 to-transparent"></div>
                 </div>
                 <div class="md:w-3/5 p-10 md:p-16">
