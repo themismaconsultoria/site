@@ -85,26 +85,24 @@
       ]
     }
     </script>
-
     <style>
-        body { font-family: 'Inter', sans-serif; }
-        h1, h2, h3, .font-serif { font-family: 'Playfair Display', serif; }
-        .navy-bg { background-color: #0A192F; }
-        .accent-gold { color: #D4AF37; }
-        html { scroll-behavior: smooth; }
-        .card-hover { transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
-        .card-hover:hover {
+        body{ font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-serif{ font-family: 'Playfair Display', serif; }
+        .navy-bg{ background-color: #0A192F; }
+        .accent-gold{ color: #D4AF37; }
+        html{ scroll-behavior: smooth; }
+        .card-hover{ transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); }
+        .card-hover:hover{
             transform: translateY(-8px);
             box-shadow: 0 20px 25px -5px rgba(0,0,0,.05), 0 8px 10px -6px rgba(0,0,0,.01);
             border-color: rgba(212,175,55,.3);
         }
-        .float-animation { animation: float 6s ease-in-out infinite; }
         @keyframes float {
             0% { transform: translateY(0px); }
             50% { transform: translateY(-15px); }
             100% { transform: translateY(0px); }
         }
-        .gradient-text {
+        .gradient-text{
             background: linear-gradient(135deg,#D4AF37 0%,#B8860B 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -115,20 +113,20 @@
             70% { box-shadow: 0 0 0 15px rgba(37,211,102,0); }
             100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); }
         }
-        .whatsapp-float { animation: pulse-whatsapp 2.5s infinite; }
-        .faq-content {
+        .whatsapp-float{ animation: pulse-whatsapp 2.5s infinite; }
+        .faq-content{
             transition: all .3s ease-in-out;
             max-height: 0;
             overflow: hidden;
             opacity: 0;
         }
-        .faq-content.open {
+        .faq-content.open{
             max-height: 500px;
             opacity: 1;
             margin-top: 1rem;
         }
-        .faq-icon { transition: transform .3s ease; }
-        .faq-icon.open { transform: rotate(180deg); }
+        .faq-icon{ transition: transform .3s ease; }
+        .faq-icon.open{ transform: rotate(180deg); }
     </style>
 <style id="themis-v2">
 :root{color-scheme:dark;--gold:#d4af69;--ink:#0b0b0b;--panel:#171717}
@@ -142,11 +140,8 @@ section [class*="text-slate-6"],section [class*="text-slate-5"]{color:#c3bfb7!im
 section [class*="text-amber-6"],section [class*="text-amber-7"],.accent-gold{color:var(--gold)!important}
 section [class*="border-slate-"]{border-color:#39332a!important}
 section [class*="shadow-"]{box-shadow:none}
-#inicio{background:radial-gradient(ellipse at 80% 40%,#302619 0%,#101010 55%,#080808 100%)!important}
-#inicio>.absolute{display:none}
-#inicio h1{letter-spacing:-.035em}
 .gradient-text{background:linear-gradient(120deg,#f0d59b,#b68a42);background-clip:text;-webkit-background-clip:text}
-#inicio a:first-child,header nav a:last-child{background:linear-gradient(110deg,#e5c586,#b88d46)!important;color:#101010!important}
+header nav a:last-child{background:linear-gradient(110deg,#e5c586,#b88d46)!important;color:#101010!important}
 .card-hover{border-radius:12px!important}
 .card-hover:hover{border-color:var(--gold)!important;box-shadow:0 12px 35px #0005!important}
 input,textarea,select{background:#171717!important;color:#f4efe5!important;border-color:#65543b!important}
@@ -156,14 +151,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,
 <style id="themis-editorial">
 header{backdrop-filter:blur(18px);background:rgba(8,8,8,.96)!important}
 header .container{max-width:1320px}
-#inicio{min-height: min(850px,100svh);display:flex;align-items:center}
-#inicio h1{font-size:clamp(2.7rem,5.4vw,5.5rem);line-height:1.06;color:#f4efe5!important}
-#inicio .gradient-text{color:#d4af69!important;-webkit-text-fill-color:#d4af69}
-#inicio .float-animation{animation:none}
-#inicio .float-animation>div:first-child{background:#b18a48!important;opacity:.24}
-#inicio .float-animation>div:nth-child(2){border:1px solid #9e793e!important;border-radius:16px}
-#inicio .float-animation img{filter:brightness(.84) saturate(.65)}
-#inicio a[href="#especialidades"]{background:transparent!important;border:1px solid #a98950!important;color:#e8d2a6!important}
 section>.absolute[class*="bg-gradient"]{background:linear-gradient(135deg,#0b0b0b,#211b13)!important}
 section [class*="bg-slate-900"],section [class*="bg-slate-800"]{background:#171717!important}
 section [class*="border-amber-"]{border-color:#65543b!important}
@@ -176,61 +163,14 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 #contato button[type="submit"]{background:linear-gradient(110deg,#e5c586,#b88d46)!important;color:#111!important}
 #inicio+div{background:linear-gradient(100deg,#17130d,#292116)!important;border-block:1px solid #59482e}
 #inicio+div p{color:#e7ca91!important}
-@media(max-width:640px){header .container{padding:12px 16px}header a>div:first-child{width:48px;height:48px}header a span:first-child{font-size:1.15rem}header a span:last-child{letter-spacing:.12em;font-size:9px}section:not(#inicio){padding-top:64px!important;padding-bottom:64px!important}#inicio{min-height:auto;padding-top:130px!important;padding-bottom:64px!important}#inicio .container{gap:28px}#inicio a{width:100%;justify-content:center;text-align:center}section h2{font-size:2rem!important}#inicio+div .grid{gap:18px}}
+@media(max-width:640px){header .container{padding:12px 16px}header a>div:first-child{width:48px;height:48px}header a span:first-child{font-size:1.15rem}header a span:last-child{letter-spacing:.12em;font-size:9px}section h2{font-size:2rem!important}#inicio+div .grid{gap:18px}}
 </style>
     <link rel="stylesheet" href="/assets/css/themis.css">
-    <style>
-        #inicio.hero-banner { display: block; padding: 108px 24px 28px !important; }
-        #inicio .hero-banner-title { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-        .hero-banner-image { display: block; width: min(100%, 1320px); height: auto; margin: 0 auto; border: 1px solid #7d612f; border-radius: 14px; }
-        .hero-banner-actions { display: flex; justify-content: center; gap: 14px; margin: 16px auto 0; }
-        #inicio .hero-banner-actions a { display: block; width: auto; padding: 12px 20px; border: 1px solid #957744; border-radius: 10px; color: #ecdfc5; font-weight: 650; text-align: center; }
-        #inicio .hero-banner-actions .hero-banner-primary { background: linear-gradient(100deg, #e6c584, #af833d); color: #171107; }
-        @media (max-width: 640px) {
-            #inicio.hero-banner { padding: 86px 12px 18px !important; }
-            .hero-banner-image { border-radius: 8px; }
-            .hero-banner-actions { display: grid; gap: 8px; margin-top: 12px; }
-            #inicio .hero-banner-actions a { padding: 10px 12px; font-size: .85rem; }
-        }
-    </style>
-    <style>
-        #inicio.hero-banner { padding: 89px 0 0 !important; background: #100e0c !important; }
-        .hero-banner-image { width: min(100%, 1440px); border: 0; border-radius: 0; mask-image: linear-gradient(to bottom, transparent, #000 8%, #000 88%, transparent); }
-        .hero-banner-actions { position: relative; margin: -17px auto 0; padding: 0 20px 30px; }
-        .banner-intro { width: min(calc(100% - 48px), 900px); margin: 0 auto; padding: 25px 0 40px; border-top: 1px solid #423521; text-align: center; }
-        #inicio .banner-intro h2 { margin: 0 0 13px; color: #e5bf7d; font-size: clamp(1.55rem, 3vw, 2.3rem); line-height: 1.18; }
-        .banner-intro p { margin: 11px auto 0; max-width: 74ch; color: #e0d5c5; line-height: 1.6; }
-        @media (max-width: 640px) {
-            #inicio.hero-banner { padding: 72px 0 0 !important; }
-            .hero-banner-image { mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 89%, transparent); }
-            .hero-banner-actions { margin-top: 0; padding-bottom: 20px; }
-            .banner-intro { width: calc(100% - 36px); padding: 18px 0 26px; text-align: left; }
-            #inicio .banner-intro h2 { font-size: 1.55rem !important; }
-            .banner-intro p { font-size: .95rem; }
-        }
-
-        #sobre.institutional-art-section, #autoridade.institutional-art-section, #demandas.institutional-art-section, #especialidades.institutional-art-section, #metodologia.institutional-art-section, #impacto.institutional-art-section, #compromissos.institutional-art-section, #atuacao.institutional-art-section, #protocolo.institutional-art-section {
-            padding: clamp(20px, 3vw, 40px) 0;
-            background: radial-gradient(ellipse at center, #191209, #100e0c 78%) !important;
-        }
-        .institutional-art-heading { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-        .institutional-full-art { display: block; width: min(100%, 1440px); height: auto; margin: 0 auto; }
-        .demandas-art {
-            mask-image: linear-gradient(to right, transparent, #000 1%, #000 99%, transparent),
-                        linear-gradient(to bottom, transparent, #000 1.3%, #000 97.5%, transparent);
-            mask-composite: intersect;
-        }
-        .institutional-art-transcript { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-        .specialty-art-layout { width: min(100%, 1440px); position: relative; margin: 0 auto; }
-        .specialty-hotspot { position: absolute; display: block; min-height: 24px; border-radius: 999px; }
-        .specialty-hotspot:hover, .specialty-hotspot:focus-visible { outline: 2px solid #f8d87d; outline-offset: 2px; }
-        .specialty-analysis { left: 79%; top: 9%; width: 19%; height: 7.6%; }
-        .specialty-defense { left: 13%; top: 42.8%; width: 19%; height: 5%; }
-        .specialty-diagnosis { left: 75%; top: 82.6%; width: 20%; height: 7.6%; }
-        #defesa-penal-economica { top: 78%; left: 20%; scroll-margin-top: 105px; }
-    </style>
+    
+    
     <link rel="stylesheet" href="/assets/css/fluidez.css">
     <link rel="stylesheet" href="/assets/css/secoes.css">
+    <link rel="stylesheet" href="/assets/css/melhorias.css">
 </head>
 
 <body class="bg-[#F8F9FA] text-slate-800 selection:bg-amber-200 selection:text-amber-900">
@@ -273,16 +213,27 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     </header>
 
     <main>
-    <section id="inicio" class="hero-banner" tabindex="-1" aria-labelledby="hero-title">
-        <h1 id="hero-title" class="hero-banner-title">A força de uma tese começa na precisão da prova.</h1>
-        <img class="hero-banner-image" src="/assets/img/themis-banner.webp"
-             srcset="/assets/img/themis-banner-mobile.webp 886w, /assets/img/themis-banner.webp 1774w"
-             sizes="(max-width: 1440px) 100vw, 1440px"
-             width="1774" height="887" fetchpriority="high"
-             alt="THEMIS M.A Consultoria Forense. Auditoria forense, inteligência probatória, cálculos especializados e estratégia recursal. Suporte técnico exclusivo para advogados e escritórios de advocacia. Atuação nacional com sigilo técnico e estratégico.">
-        <div class="hero-banner-actions">
-            <a class="hero-banner-primary" href="#contato">Solicitar Auditoria Estratégica</a>
-            <a href="#especialidades">Ver Áreas de Atuação</a>
+    <section id="inicio" class="hx" tabindex="-1" aria-labelledby="hero-title">
+        <div class="hx-inner">
+            <figure class="hx-photo">
+                <img src="/assets/img/themis-capa.webp" alt="Consultora da THEMIS M.A em escritório com estátua da Justiça ao fundo" width="680" height="887" fetchpriority="high" decoding="async">
+            </figure>
+            <div class="hx-text">
+                <p class="hx-brand">THEMIS M.A <span>Consultoria Forense</span></p>
+                <h1 id="hero-title" class="hx-title">A força de uma tese começa na <em>precisão da prova.</em></h1>
+                <ul class="hx-pillars">
+                    <li><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#file-search"/></svg><span>Auditoria forense</span></li>
+                    <li><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#target"/></svg><span>Inteligência probatória</span></li>
+                    <li><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calculator"/></svg><span>Cálculos especializados</span></li>
+                    <li><svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#scale"/></svg><span>Estratégia recursal</span></li>
+                </ul>
+                <p class="hx-tag">Suporte técnico exclusivo para advogados e escritórios de advocacia</p>
+                <p class="hx-meta"><span><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#map-pin"/></svg> Atuação nacional</span><span><svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#shield-check"/></svg> Sigilo técnico e estratégico</span></p>
+                <div class="hx-actions">
+                    <a class="ts-btn ts-btn-solid" href="#contato">Solicitar Auditoria Estratégica <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+                    <a class="ts-btn" href="#especialidades">Ver Áreas de Atuação</a>
+                </div>
+            </div>
         </div>
         <div class="banner-intro">
             <h2>Inteligência Forense para Casos de Alta Complexidade</h2>
@@ -456,6 +407,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                     <p>Suporte técnico à advocacia em casos de lavagem de capitais e organização criminosa, com análise documental e probatória.</p>
                 </div>
                 <a class="ts-btn ts-btn-solid" href="#contato">Solicitar diagnóstico técnico <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"/></svg></a>
+                <div class="ts-feature-actions-wa"><a class="wa-btn" href="https://wa.me/5511978353047" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Falar no WhatsApp</a></div>
             </div>
         </div>
     </section>
@@ -728,6 +680,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                                 <div><p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold mb-1">E-mail Institucional</p><p class="text-[13px] sm:text-sm md:text-lg font-light group-hover:text-amber-400 transition-colors">contato@&#8203;themisconsultoriaforense.com.br</p></div>
                             </a>
                         </div>
+                        <div class="contact-wa"><a class="wa-btn" href="https://wa.me/5511978353047" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg> Falar no WhatsApp</a></div>
                     </div>
 
                 </div>
@@ -870,6 +823,19 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             });
         });
 
+    </script>
+    <a class="wa-float-x" href="https://wa.me/5511978353047" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+    <script>
+    (function () {
+        var btn = document.querySelector('.wa-float-x');
+        if (!btn || !('IntersectionObserver' in window)) return;
+        var hero = document.getElementById('inicio'), foot = document.querySelector('footer');
+        var heroOn = true, footOn = false;
+        function update() { btn.classList.toggle('is-hidden', heroOn || footOn); }
+        btn.classList.add('is-hidden');
+        new IntersectionObserver(function (e) { heroOn = e[0].isIntersecting; update(); }, { rootMargin: '-40% 0px 0px 0px' }).observe(hero);
+        new IntersectionObserver(function (e) { footOn = e[0].isIntersecting; update(); }).observe(foot);
+    })();
     </script>
 </body>
 </html>

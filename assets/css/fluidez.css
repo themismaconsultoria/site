@@ -5,7 +5,7 @@
    ========================================================================== */
 
 /* 1) Um único fundo contínuo para a página inteira (tom das bordas das artes) */
-html, body {
+html, body{
     background:
         radial-gradient(1200px 900px at 15% 20%, rgba(120, 78, 28, .16), transparent 70%),
         radial-gradient(1100px 900px at 85% 55%, rgba(120, 78, 28, .13), transparent 70%),
@@ -14,21 +14,14 @@ html, body {
     background-attachment: fixed !important;
 }
 main, main > section, main section,
-#sobre.institutional-art-section, #autoridade.institutional-art-section,
-#demandas.institutional-art-section, #especialidades.institutional-art-section,
-#metodologia.institutional-art-section, #impacto.institutional-art-section,
-#compromissos.institutional-art-section, #atuacao.institutional-art-section,
-#protocolo.institutional-art-section, #inicio.hero-banner,
-main section:not(#_):nth-of-type(n) {
+main section:not(#_):nth-of-type(n){
     background: transparent !important;
     border: 0 !important;
 }
 main > section > .absolute.top-0.h-px,
-main > section > .absolute[class*="blur"] { display: none; }
+main > section > .absolute[class*="blur"]{ display: none; }
 
-/* 2) Artes: bordas esfumadas nos 4 lados, fundindo-se ao fundo */
-.institutional-full-art,
-.hero-banner-image {
+/* 2) Artes: bordas esfumadas nos 4 lados{
     -webkit-mask-image:
         linear-gradient(to bottom, transparent 0, #000 3.5%, #000 96.5%, transparent 100%),
         linear-gradient(to right, transparent 0, #000 2.5%, #000 97.5%, transparent 100%);
@@ -38,25 +31,14 @@ main > section > .absolute[class*="blur"] { display: none; }
         linear-gradient(to right, transparent 0, #000 2.5%, #000 97.5%, transparent 100%);
     mask-composite: intersect;
 }
-.hero-banner-image {
-    -webkit-mask-image:
-        linear-gradient(to bottom, #000 0, #000 88%, transparent 100%),
-        linear-gradient(to right, transparent 0, #000 4%, #000 96%, transparent 100%);
-    mask-image:
-        linear-gradient(to bottom, #000 0, #000 88%, transparent 100%),
-        linear-gradient(to right, transparent 0, #000 4%, #000 96%, transparent 100%);
-}
 
-/* 3) Espaçamento original entre as artes, sem sobreposição */
-main section.institutional-art-section { position: relative; }
-
-.institutional-art-section .institutional-full-art { position: relative; }
+/* 3) Espaçamento original entre as artes{ position: relative; }
 
 /* 4) Seções em HTML (depoimentos, dúvidas, contato) no mesmo estilo das artes */
-main > section.py-24:not(#_) { padding-top: 4.5rem !important; padding-bottom: 4.5rem !important; }
+main > section.py-24:not(#_){ padding-top: 4.5rem !important; padding-bottom: 4.5rem !important; }
 
 main > section.py-24 h2.font-serif,
-#contato h2.font-serif {
+#contato h2.font-serif{
     background: linear-gradient(180deg, #fbe7b0 0%, #e3bd6a 45%, #b5852f 100%);
     -webkit-background-clip: text;
     background-clip: text;
@@ -68,7 +50,7 @@ main > section.py-24 h2.font-serif,
 /* rótulo pequeno vira "faixa" dourada, como nas artes */
 main > section.py-24 .text-center > span.uppercase,
 main > section.py-24 > .container > p.uppercase,
-#contato span.uppercase.block {
+#contato span.uppercase.block{
     display: table !important;
     margin-left: auto; margin-right: auto;
     padding: .35rem 1.1rem;
@@ -78,12 +60,12 @@ main > section.py-24 > .container > p.uppercase,
     letter-spacing: .25em;
     box-shadow: 0 0 18px rgba(212, 160, 60, .35);
 }
-#contato .lg\:w-2\/5 span.uppercase.block { margin-left: 0; }
+#contato .lg\:w-2\/5 span.uppercase.block{ margin-left: 0; }
 
 /* cartões com moldura dourada e brilho, como os cards das artes */
 main > section.py-24 .rounded-3xl,
 main > section.py-24 details,
-#contato > .container > div {
+#contato > .container > div{
     border: 1px solid rgba(227, 189, 106, .55) !important;
     background: linear-gradient(180deg, rgba(40, 27, 10, .85), rgba(14, 10, 5, .92)) !important;
     box-shadow:
@@ -91,37 +73,37 @@ main > section.py-24 details,
         0 0 22px rgba(212, 160, 60, .14),
         inset 0 1px 0 rgba(255, 220, 150, .12) !important;
 }
-main > section.py-24 .rounded-3xl, main > section.py-24 details { border-radius: 18px !important; }
+main > section.py-24 .rounded-3xl, main > section.py-24 details{ border-radius: 18px !important; }
 main > section.py-24 .rounded-3xl:hover,
 main > section.py-24 details:hover,
-main > section.py-24 details[open] {
+main > section.py-24 details[open]{
     border-color: rgba(240, 209, 138, .9) !important;
     box-shadow: 0 0 0 1px rgba(0,0,0,.6), 0 0 30px rgba(212, 160, 60, .28) !important;
 }
-main > section.py-24 .rounded-3xl p.text-lg { color: #efe4cf !important; }
-main > section.py-24 .rounded-3xl svg { color: rgba(227, 189, 106, .25) !important; }
-main > section.py-24 .rounded-full.bg-gradient-to-br {
+main > section.py-24 .rounded-3xl p.text-lg{ color: #efe4cf !important; }
+main > section.py-24 .rounded-3xl svg{ color: rgba(227, 189, 106, .25) !important; }
+main > section.py-24 .rounded-full.bg-gradient-to-br{
     background: radial-gradient(circle at 35% 30%, #fbe7b0, #c99a45 55%, #7a5418) !important;
     color: #1a1206 !important;
     box-shadow: 0 0 14px rgba(212, 160, 60, .4) !important;
 }
-main > section.py-24 .w-16.h-1 { background: linear-gradient(90deg, transparent, #e3bd6a, transparent) !important; width: 9rem; height: 2px; }
+main > section.py-24 .w-16.h-1{ background: linear-gradient(90deg, transparent, #e3bd6a, transparent) !important; width: 9rem; height: 2px; }
 
 /* contato: painéis internos transparentes, moldura única dourada */
-#contato .navy-bg, #contato .lg\:w-3\/5, #contato [class*="bg-white"] { background: transparent !important; }
-#contato .lg\:w-2\/5 { border-right: 1px solid rgba(227, 189, 106, .25); }
-#contato input, #contato textarea, #contato select {
+#contato .navy-bg, #contato .lg\:w-3\/5, #contato [class*="bg-white"]{ background: transparent !important; }
+#contato .lg\:w-2\/5{ border-right: 1px solid rgba(227, 189, 106, .25); }
+#contato input, #contato textarea, #contato select{
     background: rgba(10, 7, 3, .7) !important;
     border-color: rgba(227, 189, 106, .45) !important;
 }
-#contato input:focus, #contato textarea:focus, #contato select:focus {
+#contato input:focus, #contato textarea:focus, #contato select:focus{
     border-color: #f0d18a !important;
     box-shadow: 0 0 0 3px rgba(212, 160, 60, .2) !important;
     outline: none;
 }
 
 /* faixa de números (+500, +10...) integrada ao fundo */
-main > #inicio + div {
+main > #inicio + div{
     background:
         linear-gradient(90deg, transparent, rgba(227,189,106,.45), transparent) top / 100% 1px no-repeat,
         linear-gradient(90deg, transparent, rgba(227,189,106,.45), transparent) bottom / 100% 1px no-repeat,
@@ -129,21 +111,17 @@ main > #inicio + div {
     border: 0 !important;
     box-shadow: none !important;
 }
-main > #inicio + div p.font-serif {
+main > #inicio + div p.font-serif{
     background: linear-gradient(180deg, #fbe7b0, #e3bd6a 50%, #b5852f);
     -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
 }
-main > #inicio + div p.font-serif svg { color: #e3bd6a; -webkit-text-fill-color: initial; }
-main > #inicio + div .divide-x > * { border-color: rgba(227,189,106,.25) !important; }
-
-/* faixa de números do topo e rodapé sem linhas duras */
-#inicio .banner-intro { border-top: 0; background: linear-gradient(90deg, transparent, rgba(227,189,106,.35), transparent) top / 100% 1px no-repeat; }
-footer { background: linear-gradient(180deg, transparent, #070503 60%) !important; border-top: 0 !important; }
-header { background: rgba(8, 6, 3, .86) !important; backdrop-filter: blur(10px); border-bottom-color: rgba(227,189,106,.18) !important; }
+main > #inicio + div p.font-serif svg{ color: #e3bd6a; -webkit-text-fill-color: initial; }
+main > #inicio + div .divide-x > *{ border-color: rgba(227,189,106,.25) !important; }
+footer{ background: linear-gradient(180deg, transparent, #070503 60%) !important; border-top: 0 !important; }
+header{ background: rgba(8, 6, 3, .86) !important; backdrop-filter: blur(10px); border-bottom-color: rgba(227,189,106,.18) !important; }
 
 @media (max-width: 640px) {
-    /* celular: artes próximas umas das outras, sem sobreposição */
-    main section.institutional-art-section:not(#_) { padding-top: 6px !important; padding-bottom: 6px !important; }
-    main > section.py-24:not(#_) { padding-top: 3rem !important; padding-bottom: 3rem !important; }
-    #contato .lg\:w-2\/5 { border-right: 0; border-bottom: 1px solid rgba(227, 189, 106, .25); }
+    /* celular: artes próximas umas das outras{ padding-top: 6px !important; padding-bottom: 6px !important; }
+    main > section.py-24:not(#_){ padding-top: 3rem !important; padding-bottom: 3rem !important; }
+    #contato .lg\:w-2\/5{ border-right: 0; border-bottom: 1px solid rgba(227, 189, 106, .25); }
 }
