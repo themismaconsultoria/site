@@ -4,23 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5MSVHK6R25"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-5MSVHK6R25');
-    </script>
+    <script defer src="/assets/js/analytics.js"></script>
 
     <title>Themis M.A | Perícia e Auditoria Forense para Advocacia</title>
     <meta name="description" content="Auditoria e perícia forense para advocacia: cálculos, análise contratual e estruturação probatória. Atendimento nacional a advogados e escritórios. Conheça a Themis M.A.">
     <link rel="canonical" href="https://themisconsultoriaforense.com.br/">
-    <link rel="icon" type="image/png" href="/assets/img/favicon-logo.png">
+    <link rel="icon" type="image/png" href="/assets/img/themis-favicon.png">
 
     <meta property="og:title" content="Themis M.A - Consultoria Forense">
     <meta property="og:description" content="Auditoria e perícia forense para advocacia: cálculos, análise contratual e estruturação probatória para litígios de alta complexidade.">
-    <meta property="og:image" content="https://themisconsultoriaforense.com.br/assets/img/themis-ma-foto.jpg">
+    <meta property="og:image" content="https://themisconsultoriaforense.com.br/assets/img/themis-compartilhamento.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Logotipo dourado da Themis M.A Consultoria Forense">
+    <meta name="twitter:image" content="https://themisconsultoriaforense.com.br/assets/img/themis-compartilhamento.jpg">
+    <meta name="twitter:image:alt" content="Logotipo dourado da Themis M.A Consultoria Forense">
     <meta property="og:url" content="https://themisconsultoriaforense.com.br/">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
@@ -30,17 +28,16 @@
     <meta name="theme-color" content="#080808">
 
     <link rel="stylesheet" href="/assets/css/tailwind.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
-    <script defer src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.js"></script>
 
     <!-- Dados estruturados: ajuda o Google a exibir a Themis M.A como negócio/serviço jurídico nos resultados de busca -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LegalService",
+      "@type": "ProfessionalService",
       "name": "Themis M.A Consultoria Forense",
       "url": "https://themisconsultoriaforense.com.br/",
       "image": "https://themisconsultoriaforense.com.br/assets/img/themis-ma-foto.jpg",
+      "logo": "https://themisconsultoriaforense.com.br/assets/img/themis-logo-416.webp",
       "description": "Auditoria e perícia forense para advocacia: cálculos, análise contratual e estruturação probatória para litígios de alta complexidade.",
       "email": "contato@themisconsultoriaforense.com.br",
       "telephone": "+5511978353047",
@@ -178,27 +175,23 @@ section [class*="rounded-3xl"]{border-radius:16px}
 section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd79!important}
 #contato button[type="submit"]{background:linear-gradient(110deg,#e5c586,#b88d46)!important;color:#111!important}
 #contato button:disabled{opacity:.6;cursor:wait}
-#form-success:not(.hidden){background:#172b20!important;color:#b8e8c8!important}
-#form-error:not(.hidden){background:#321b1b!important;color:#ffc5c5!important}
+#form-success:not([hidden]){background:#172b20!important;color:#b8e8c8!important}
+#form-error:not([hidden]){background:#321b1b!important;color:#ffc5c5!important}
 #inicio+div{background:linear-gradient(100deg,#17130d,#292116)!important;border-block:1px solid #59482e}
 #inicio+div p{color:#e7ca91!important}
 @media(max-width:640px){header .container{padding:12px 16px}header a>div:first-child{width:48px;height:48px}header a span:first-child{font-size:1.15rem}header a span:last-child{letter-spacing:.12em;font-size:9px}section:not(#inicio){padding-top:64px!important;padding-bottom:64px!important}#inicio{min-height:auto;padding-top:130px!important;padding-bottom:64px!important}#inicio .container{gap:28px}#inicio a{width:100%;justify-content:center;text-align:center}section h2{font-size:2rem!important}#inicio+div .grid{gap:18px}}
 </style>
+    <link rel="stylesheet" href="/assets/css/themis.css">
 </head>
 
 <body class="bg-[#F8F9FA] text-slate-800 selection:bg-amber-200 selection:text-amber-900">
 
-    <a href="#inicio" style="position:absolute;left:12px;top:0;z-index:100;background:#d4af69;color:#111;padding:10px;transform:translateY(-120%)" onfocus="this.style.transform='none'" onblur="this.style.transform='translateY(-120%)'">Ir para o conteúdo</a>
+    <a href="#inicio" class="skip-link">Ir para o conteúdo</a>
     <!-- Header & Navegação -->
     <header class="fixed w-full z-50 navy-bg border-b border-white/10 transition-all duration-300">
         <div class="container mx-auto px-6 py-4 flex justify-between items-center">
             <a href="#inicio" class="flex items-center gap-4 group cursor-pointer">
-                <div class="w-16 h-16 md:w-20 md:h-20 rounded-full border-[3px] border-amber-500/40 p-[2px] overflow-hidden shadow-md group-hover:border-amber-500 transition-colors duration-300 bg-white">
-                    <img src="/assets/img/themis-ma-foto.jpg"
-                         alt="Foto Themis M.A"
-                         width="80" height="80"
-                         class="w-full h-full rounded-full object-cover">
-                </div>
+                <img src="/assets/img/themis-logo-96.webp" alt="" width="96" height="96" class="header-logo">
 
                 <div class="flex flex-col border-l-2 border-white/20 pl-4">
                     <span class="text-2xl font-bold tracking-tight text-white leading-none uppercase group-hover:text-amber-400 transition-colors">Themis M.A</span>
@@ -206,7 +199,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                 </div>
             </a>
 
-            <nav class="hidden lg:flex items-center gap-8 font-semibold text-xs uppercase tracking-widest text-slate-300">
+            <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-8 font-semibold text-xs uppercase tracking-widest text-slate-300">
                 <a href="#inicio" class="hover:text-amber-400 transition-colors">Início</a>
                 <a href="#especialidades" class="hover:text-amber-400 transition-colors">Especialidades</a>
                 <a href="#autoridade" class="hover:text-amber-400 transition-colors">Especialista</a>
@@ -215,12 +208,12 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             </nav>
 
             <button class="lg:hidden text-white bg-white/10 p-2 rounded-lg hover:bg-white/20 transition-colors" id="mobile-menu-btn" aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menu">
-                <i data-lucide="menu"></i>
+                <span aria-hidden="true">☰</span>
             </button>
         </div>
 
         <div id="mobile-menu" class="hidden lg:hidden absolute w-full top-full left-0 navy-bg border-t border-white/10 shadow-2xl">
-            <nav class="flex flex-col p-6 gap-6 font-semibold text-sm uppercase tracking-widest text-center text-slate-300">
+            <nav aria-label="Navegação móvel" class="flex flex-col p-6 gap-6 font-semibold text-sm uppercase tracking-widest text-center text-slate-300">
                 <a href="#inicio" class="mobile-link hover:text-amber-400 transition-colors">Início</a>
                 <a href="#especialidades" class="mobile-link hover:text-amber-400 transition-colors">Especialidades</a>
                 <a href="#autoridade" class="mobile-link hover:text-amber-400 transition-colors">Especialista</a>
@@ -230,8 +223,9 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         </div>
     </header>
 
+    <main>
     <!-- Hero Section -->
-    <section id="inicio" class="relative pt-36 pb-20 lg:pt-52 lg:pb-32 overflow-hidden">
+    <section id="inicio" tabindex="-1" class="relative pt-36 pb-20 lg:pt-52 lg:pb-32 overflow-hidden">
         <div class="absolute inset-0 -z-10 bg-gradient-to-b from-slate-50 to-slate-100">
             <div class="absolute top-0 right-0 w-[600px] h-[600px] bg-amber-100/40 rounded-full blur-[120px] mix-blend-multiply"></div>
             <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-amber-500/10 rounded-full blur-[100px] mix-blend-multiply"></div>
@@ -263,7 +257,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 
                 <div class="flex flex-wrap gap-5">
                     <a href="#contato" class="px-8 py-4 bg-slate-900 text-white rounded-xl font-bold hover:bg-amber-600 transition-all shadow-xl shadow-slate-900/20 hover:shadow-amber-600/30 flex items-center gap-3 group">
-                        Solicitar Auditoria Estratégica <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                        Solicitar Auditoria Estratégica <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"></use></svg>
                     </a>
                     <a href="#especialidades" class="px-8 py-4 bg-white border border-slate-200 text-slate-700 rounded-xl font-bold hover:border-amber-500 hover:text-amber-600 transition-all shadow-sm">
                         Ver Áreas de Atuação
@@ -271,12 +265,12 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                 </div>
             </div>
 
-            <div class="relative hidden lg:block float-animation">
+            <div class="relative hero-image float-animation">
                 <div class="absolute -inset-4 bg-gradient-to-tr from-amber-200 to-amber-50 rounded-[2rem] transform rotate-3 opacity-60"></div>
                 <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/3] group">
                     <img src="/assets/img/consultoria-forense-hero.jpg" alt="Consultoria Forense" width="1080" height="1080" fetchpriority="high" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     <div class="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/20 to-transparent"></div>
-                    <div class="absolute bottom-10 left-10 text-white">
+                    <div class="absolute hero-caption text-white">
                         <div class="flex items-center gap-3 mb-3">
                             <div class="w-8 h-px bg-amber-500"></div>
                             <p class="text-xs font-bold uppercase tracking-[0.2em] text-amber-400">Rigor técnico</p>
@@ -305,7 +299,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                     <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-amber-100">Sigilo Profissional</p>
                 </div>
                 <div class="px-4 border-r-0">
-                    <p class="text-3xl md:text-4xl font-serif font-bold text-white mb-1"><i data-lucide="map-pin" class="w-8 h-8 mx-auto inline-block"></i></p>
+                    <p class="text-3xl md:text-4xl font-serif font-bold text-white mb-1"><svg class="w-8 h-8 mx-auto inline-block" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#map-pin"></use></svg></p>
                     <p class="text-[10px] md:text-xs font-bold uppercase tracking-widest text-amber-100">Atuação Nacional</p>
                 </div>
             </div>
@@ -315,17 +309,21 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     <!-- Identidade e Valor -->
     <section id="sobre" class="py-24 bg-white relative">
         <div class="container mx-auto px-6">
-            <div class="max-w-4xl mx-auto text-center mb-16">
-                <h2 class="text-4xl lg:text-5xl mb-6 font-serif text-slate-900">A Nossa Identidade</h2>
-                <div class="w-16 h-1 bg-gradient-to-r from-amber-400 to-amber-600 mx-auto mb-6 rounded-full"></div>
-                <p class="text-lg text-slate-500 font-light">Apoiando demandas com rigor metodológico e inteligência forense.</p>
+            <div class="identity-intro">
+                <picture>
+                    <img src="/assets/img/themis-logo-416.webp" srcset="/assets/img/themis-logo-416.webp 416w, /assets/img/themis-logo-832.webp 832w" sizes="(max-width: 640px) 210px, 300px" width="416" height="416" loading="lazy" decoding="async" alt="Logotipo da Themis M.A Consultoria Forense">
+                </picture>
+                <div>
+                    <h2 class="text-4xl lg:text-5xl mb-6 font-serif text-slate-900">A Nossa Identidade</h2>
+                    <p class="text-lg text-slate-500 font-light">Apoiando demandas com rigor metodológico e inteligência forense.</p>
+                </div>
             </div>
 
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="p-10 border border-slate-100 rounded-3xl bg-slate-50/50 hover:bg-white hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,.05)] transition-all duration-500 group relative overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-amber-100/50 rounded-bl-full -z-10 group-hover:bg-amber-100 transition-colors duration-500"></div>
                     <div class="w-14 h-14 bg-white shadow-sm border border-slate-100 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-amber-600 transition-all duration-300 group-hover:scale-110">
-                        <i data-lucide="target" class="w-7 h-7 text-slate-700 group-hover:text-white transition-colors"></i>
+                        <svg class="w-7 h-7 text-slate-700 group-hover:text-white transition-colors" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#target"></use></svg>
                     </div>
                     <h3 class="text-2xl mb-4 font-bold text-slate-900 font-serif">A Missão</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">Oferecer análises técnicas fundamentadas para apoiar a advocacia em demandas de alta complexidade, com rigor metodológico e clareza.</p>
@@ -334,7 +332,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                 <div class="p-10 border border-slate-100 rounded-3xl bg-slate-50/50 hover:bg-white hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,.05)] transition-all duration-500 group relative overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-slate-200/50 rounded-bl-full -z-10 group-hover:bg-slate-200 transition-colors duration-500"></div>
                     <div class="w-14 h-14 bg-white shadow-sm border border-slate-100 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-slate-900 transition-all duration-300 group-hover:scale-110">
-                        <i data-lucide="zap" class="w-7 h-7 text-slate-700 group-hover:text-white transition-colors"></i>
+                        <svg class="w-7 h-7 text-slate-700 group-hover:text-white transition-colors" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#zap"></use></svg>
                     </div>
                     <h3 class="text-2xl mb-4 font-bold text-slate-900 font-serif">O Diferencial</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">Suporte técnico de excelência que traduz dados complexos e volumosos em provas cristalinas e argumentos estratégicos decisivos para o juízo.</p>
@@ -343,7 +341,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                 <div class="p-10 border border-slate-100 rounded-3xl bg-slate-50/50 hover:bg-white hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,.05)] transition-all duration-500 group relative overflow-hidden">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-amber-100/50 rounded-bl-full -z-10 group-hover:bg-amber-100 transition-colors duration-500"></div>
                     <div class="w-14 h-14 bg-white shadow-sm border border-slate-100 rounded-2xl flex items-center justify-center mb-8 group-hover:bg-amber-600 transition-all duration-300 group-hover:scale-110">
-                        <i data-lucide="briefcase" class="w-7 h-7 text-slate-700 group-hover:text-white transition-colors"></i>
+                        <svg class="w-7 h-7 text-slate-700 group-hover:text-white transition-colors" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#briefcase"></use></svg>
                     </div>
                     <h3 class="text-2xl mb-4 font-bold text-slate-900 font-serif">Público-alvo</h3>
                     <p class="text-slate-600 text-sm leading-relaxed">Advogados e escritórios que necessitam de pareceres técnicos, auditorias profundas e cálculos rigorosos para fortalecer e blindar as suas demandas.</p>
@@ -413,70 +411,77 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                     <p class="text-slate-500 text-lg">Oito vertentes de suporte técnico desenhadas exclusivamente para a advocacia de alto padrão.</p>
                 </div>
                 <a href="#contato" class="hidden md:flex items-center gap-2 text-sm font-bold text-slate-900 hover:text-amber-600 transition border-b-2 border-transparent hover:border-amber-600 pb-1">
-                    Solicitar Análise Específica <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    Solicitar Análise Específica <svg class="w-4 h-4" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"></use></svg>
                 </a>
             </div>
 
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="shield-alert" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#shield-alert"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Auditoria Criminal</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Mapeamento de nulidades processuais e análise crítica rigorosa de provas telemáticas e digitais.</p>
-                    <a href="https://crimeeconomico.themisconsultoriaforense.com.br/" class="inline-flex items-center gap-1 text-xs font-bold text-amber-600 hover:text-amber-700 mt-4">
-                        Defesa em Lavagem de Capitais e Org. Criminosa <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                    <a href="#defesa-penal-economica" class="inline-flex items-center gap-1 text-xs font-bold text-amber-600 hover:text-amber-700 mt-4">
+                        Defesa em Lavagem de Capitais e Org. Criminosa <svg class="w-3 h-3" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"></use></svg>
                     </a>
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="calculator" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calculator"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Cálculos Trabalhistas</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Elaboração impecável de liquidações de sentenças e cálculos complexos para petições iniciais.</p>
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="file-check" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#file-check"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Análise Contratual</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Revisão minuciosa de cláusulas, gestão estratégica de riscos e redação para operações de M&A.</p>
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="gavel" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#gavel"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Cível e Indenizações</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Apuramento exato de danos materiais, lucros cessantes e valoração de ativos em disputas cíveis.</p>
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="landmark" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#landmark"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Auditoria Tributária</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Identificação cirúrgica de créditos, análise de autos de infração e suporte em defesas fiscais.</p>
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="trending-up" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#trending-up"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Cálculos Financeiros</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Revisão de juros bancários, atualização de débitos e perícias contábeis de alta complexidade.</p>
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="users-2" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#users-2"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Família e Sucessões</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Investigação de ocultação patrimonial e cálculos detalhados para partilhas e inventários litigiosos.</p>
                 </div>
 
                 <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
                     <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><i data-lucide="pen-tool" class="text-amber-600 w-6 h-6"></i></div>
+                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#pen-tool"></use></svg></div>
                     <h3 class="text-xl font-bold mb-3 font-serif">Redação Estratégica</h3>
                     <p class="text-sm text-slate-500 leading-relaxed font-light">Minutas de recursos para instâncias superiores fundamentadas exclusivamente em auditorias forenses.</p>
                 </div>
             </div>
+            <aside id="defesa-penal-economica" aria-labelledby="titulo-defesa-penal" class="service-spotlight">
+                <div>
+                    <h3 id="titulo-defesa-penal" class="text-2xl font-serif">Defesa Penal Econômica</h3>
+                    <p class="text-slate-300 leading-relaxed">Suporte técnico à advocacia em casos de lavagem de capitais e organização criminosa, com análise documental e probatória.</p>
+                </div>
+                <a href="#contato" class="service-contact">Solicitar diagnóstico técnico</a>
+            </aside>
         </div>
     </section>
 
@@ -539,7 +544,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
                 <article class="bg-white rounded-3xl p-6 border border-slate-100 shadow-lg shadow-slate-200/40 hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden flex flex-col h-full">
                     <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-slate-700 to-slate-500"></div>
-                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-600"><i data-lucide="shield-alert" class="w-4 h-4"></i></div><span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Auditoria Criminal</span></div>
+                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-slate-50 flex items-center justify-center text-slate-600"><svg class="w-4 h-4" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#shield-alert"></use></svg></div><h3 class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Auditoria Criminal</h3></div>
                     <div class="mb-4 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">O Desafio</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Cliente indiciado com base em provas telemáticas recolhidas sem preservação adequada.</p></div>
                     <div class="mb-5 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">A Nossa Atuação</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Mapeamento da quebra da cadeia de custódia e ausência de espelhamento forense válido.</p></div>
                     <div class="pt-4 border-t border-slate-100 mt-auto"><span class="block text-[9px] uppercase tracking-widest text-amber-600 font-bold mb-1">Resultado Final</span><p class="text-base font-serif font-bold text-slate-900 leading-tight">Nulidade Integral das Provas</p></div>
@@ -547,15 +552,15 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 
                 <article class="bg-white rounded-3xl p-6 border border-slate-100 shadow-lg shadow-slate-200/40 hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden flex flex-col h-full">
                     <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-amber-500 to-amber-400"></div>
-                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-amber-50 flex items-center justify-center text-amber-600"><i data-lucide="calculator" class="w-4 h-4"></i></div><span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Cálculos Trabalhistas</span></div>
+                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-amber-50 flex items-center justify-center text-amber-600"><svg class="w-4 h-4" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calculator"></use></svg></div><h3 class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Cálculos Trabalhistas</h3></div>
                     <div class="mb-4 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">O Desafio</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Execução em fase de liquidação com valores superestimados por perícia judicial incorreta.</p></div>
                     <div class="mb-5 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">A Nossa Atuação</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Parecer divergente readequando a base de cálculo e expurgando verbas e juros indevidos.</p></div>
                     <div class="pt-4 border-t border-slate-100 mt-auto"><span class="block text-[9px] uppercase tracking-widest text-amber-600 font-bold mb-1">Resultado Final</span><p class="text-base font-serif font-bold text-slate-900 leading-tight">Redução Drástica do Passivo</p></div>
                 </article>
 
                 <article class="bg-white rounded-3xl p-6 border border-slate-100 shadow-lg shadow-slate-200/40 hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden flex flex-col h-full">
-                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-blue-500 to-blue-400"></div>
-                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-blue-50 flex items-center justify-center text-blue-600"><i data-lucide="file-check" class="w-4 h-4"></i></div><span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Análise Contratual</span></div>
+                    <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-amber-500 to-amber-400"></div>
+                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-amber-50 flex items-center justify-center text-amber-600"><svg class="w-4 h-4" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#file-check"></use></svg></div><h3 class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Análise Contratual</h3></div>
                     <div class="mb-4 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">O Desafio</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Operação de M&A com riscos ocultos em cláusulas de passivo e sucessão.</p></div>
                     <div class="mb-5 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">A Nossa Atuação</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Revisão minuciosa com mapeamento de contingências e reestruturação das garantias.</p></div>
                     <div class="pt-4 border-t border-slate-100 mt-auto"><span class="block text-[9px] uppercase tracking-widest text-amber-600 font-bold mb-1">Resultado Final</span><p class="text-base font-serif font-bold text-slate-900 leading-tight">Mitigação de Riscos e Fecho Seguro</p></div>
@@ -563,7 +568,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 
                 <article class="bg-white rounded-3xl p-6 border border-slate-100 shadow-lg shadow-slate-200/40 hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden flex flex-col h-full">
                     <div class="absolute top-0 left-0 w-full h-1.5 bg-gradient-to-r from-emerald-500 to-emerald-400"></div>
-                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600"><i data-lucide="gavel" class="w-4 h-4"></i></div><span class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Cível e Indenizações</span></div>
+                    <div class="flex items-center gap-3 mb-5 mt-2"><div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600"><svg class="w-4 h-4" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#gavel"></use></svg></div><h3 class="text-[10px] font-bold uppercase tracking-widest text-slate-400">Cível e Indenizações</h3></div>
                     <div class="mb-4 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">O Desafio</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Apuração complexa de lucros cessantes em quebra de contrato de exclusividade.</p></div>
                     <div class="mb-5 flex-grow"><h4 class="text-xs font-bold text-slate-900 mb-1">A Nossa Atuação</h4><p class="text-xs text-slate-500 font-light leading-relaxed">Projeção financeira fundamentada e valoração técnica exata do impacto no fluxo de caixa.</p></div>
                     <div class="pt-4 border-t border-slate-100 mt-auto"><span class="block text-[9px] uppercase tracking-widest text-amber-600 font-bold mb-1">Resultado Final</span><p class="text-base font-serif font-bold text-slate-900 leading-tight">Indenização Maximizada</p></div>
@@ -590,7 +595,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                         O nosso compromisso não é apenas entregar cálculos ou relatórios, mas sim <strong>construir teses robustas em conjunto com o advogado</strong>, garantindo total segurança jurídica em litígios complexos, auditorias preventivas e consultorias empresariais.
                     </p>
                     <div class="flex items-center gap-4 pt-6 border-t border-slate-200">
-                        <div class="w-12 h-12 bg-white shadow-sm border border-slate-100 rounded-full flex items-center justify-center text-amber-600"><i data-lucide="award" class="w-6 h-6"></i></div>
+                        <div class="w-12 h-12 bg-white shadow-sm border border-slate-100 rounded-full flex items-center justify-center text-amber-600"><svg class="w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#award"></use></svg></div>
                         <div>
                             <p class="font-bold text-sm text-slate-900">Perícia Forense Especializada</p>
                             <p class="text-xs text-slate-500 font-light">Comprometimento com o rigor material</p>
@@ -610,37 +615,37 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 
             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <div class="border border-white/10 p-10 rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] transition-colors backdrop-blur-sm relative">
-                    <i data-lucide="quote" class="absolute top-8 right-8 w-12 h-12 text-white/5"></i>
+                    <svg class="absolute top-8 right-8 w-12 h-12 text-white/5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#quote"></use></svg>
                     <p class="text-lg mb-10 leading-relaxed text-slate-300 font-light">"A clareza técnica nos cálculos trabalhistas trouxe uma segurança jurídica sem precedentes para as nossas demandas mais sensíveis."</p>
                     <div class="flex items-center gap-4"><div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-bold text-white shadow-lg">SD</div><div><p class="font-bold text-sm text-white">Sócio-Diretor</p><p class="text-[10px] text-amber-500/80 uppercase tracking-wider">Escritório Boutique</p></div></div>
                 </div>
 
                 <div class="border border-white/10 p-10 rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] transition-colors backdrop-blur-sm relative">
-                    <i data-lucide="quote" class="absolute top-8 right-8 w-12 h-12 text-white/5"></i>
+                    <svg class="absolute top-8 right-8 w-12 h-12 text-white/5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#quote"></use></svg>
                     <p class="text-lg mb-10 leading-relaxed text-slate-300 font-light">"Indispensáveis na mitigação de riscos em contratos de fusão. A visão técnica da Themis M.A é o diferencial nas nossas operações."</p>
                     <div class="flex items-center gap-4"><div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-bold text-white shadow-lg">HC</div><div><p class="font-bold text-sm text-white">Head de Corporate</p><p class="text-[10px] text-amber-500/80 uppercase tracking-wider">Banca Full-Service</p></div></div>
                 </div>
 
                 <div class="border border-white/10 p-10 rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] transition-colors backdrop-blur-sm relative">
-                    <i data-lucide="quote" class="absolute top-8 right-8 w-12 h-12 text-white/5"></i>
+                    <svg class="absolute top-8 right-8 w-12 h-12 text-white/5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#quote"></use></svg>
                     <p class="text-lg mb-10 leading-relaxed text-slate-300 font-light">"A auditoria de folhas é hoje uma ferramenta essencial de defesa nos nossos casos criminais mais volumosos."</p>
                     <div class="flex items-center gap-4"><div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-bold text-white shadow-lg">CP</div><div><p class="font-bold text-sm text-white">Coordenador Penal</p><p class="text-[10px] text-amber-500/80 uppercase tracking-wider">Banca Criminal de Elite</p></div></div>
                 </div>
 
                 <div class="border border-white/10 p-10 rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] transition-colors backdrop-blur-sm relative">
-                    <i data-lucide="quote" class="absolute top-8 right-8 w-12 h-12 text-white/5"></i>
+                    <svg class="absolute top-8 right-8 w-12 h-12 text-white/5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#quote"></use></svg>
                     <p class="text-lg mb-10 leading-relaxed text-slate-300 font-light">"A consultoria tributária deles foi cirúrgica na identificação de créditos e na estruturação de defesas fiscais."</p>
                     <div class="flex items-center gap-4"><div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-bold text-white shadow-lg">GJ</div><div><p class="font-bold text-sm text-white">Gerente Jurídico</p><p class="text-[10px] text-amber-500/80 uppercase tracking-wider">Departamento Jurídico Industrial</p></div></div>
                 </div>
 
                 <div class="border border-white/10 p-10 rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] transition-colors backdrop-blur-sm relative">
-                    <i data-lucide="quote" class="absolute top-8 right-8 w-12 h-12 text-white/5"></i>
+                    <svg class="absolute top-8 right-8 w-12 h-12 text-white/5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#quote"></use></svg>
                     <p class="text-lg mb-10 leading-relaxed text-slate-300 font-light">"Excelente suporte em cálculos financeiros. A perícia contábil deles é reconhecida pela clareza perante os magistrados."</p>
                     <div class="flex items-center gap-4"><div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-bold text-white shadow-lg">SC</div><div><p class="font-bold text-sm text-white">Sócio de Contencioso</p><p class="text-[10px] text-amber-500/80 uppercase tracking-wider">Banca de Direito Civil e Bancário</p></div></div>
                 </div>
 
                 <div class="border border-white/10 p-10 rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] transition-colors backdrop-blur-sm relative">
-                    <i data-lucide="quote" class="absolute top-8 right-8 w-12 h-12 text-white/5"></i>
+                    <svg class="absolute top-8 right-8 w-12 h-12 text-white/5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#quote"></use></svg>
                     <p class="text-lg mb-10 leading-relaxed text-slate-300 font-light">"A investigação de ocultação patrimonial foi o diferencial para a partilha justa no nosso inventário complexo."</p>
                     <div class="flex items-center gap-4"><div class="w-12 h-12 rounded-full bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-bold text-white shadow-lg">ES</div><div><p class="font-bold text-sm text-white">Especialista em Sucessões</p><p class="text-[10px] text-amber-500/80 uppercase tracking-wider">Escritório de Família de Alta Renda</p></div></div>
                 </div>
@@ -654,9 +659,9 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 <h2 class="text-4xl lg:text-5xl text-center mb-4 font-serif text-white">Compromissos com a advocacia</h2>
 <p class="text-center text-amber-500 mb-12 uppercase tracking-widest text-xs">Método, clareza e responsabilidade</p>
 <div class="grid md:grid-cols-3 gap-8">
-<div class="border border-white/10 p-8 rounded-3xl bg-white/5"><i data-lucide="shield-check" class="w-8 h-8 text-amber-400 mb-6"></i><h3 class="font-serif text-2xl mb-4">Confidencialidade</h3><p class="text-slate-300 leading-relaxed">Tratamento cuidadoso das informações recebidas e definição de canais adequados ao compartilhamento de documentos.</p></div>
-<div class="border border-white/10 p-8 rounded-3xl bg-white/5"><i data-lucide="file-search" class="w-8 h-8 text-amber-400 mb-6"></i><h3 class="font-serif text-2xl mb-4">Rastreabilidade</h3><p class="text-slate-300 leading-relaxed">Organização das fontes, critérios e limitações para permitir a conferência das análises.</p></div>
-<div class="border border-white/10 p-8 rounded-3xl bg-white/5"><i data-lucide="scale" class="w-8 h-8 text-amber-400 mb-6"></i><h3 class="font-serif text-2xl mb-4">Independência técnica</h3><p class="text-slate-300 leading-relaxed">Conclusões fundamentadas nos elementos examinados, sem promessa de resultado judicial.</p></div>
+<div class="border border-white/10 p-8 rounded-3xl bg-white/5"><svg class="w-8 h-8 text-amber-400 mb-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#shield-check"></use></svg><h3 class="font-serif text-2xl mb-4">Confidencialidade</h3><p class="text-slate-300 leading-relaxed">Tratamento cuidadoso das informações recebidas e definição de canais adequados ao compartilhamento de documentos.</p></div>
+<div class="border border-white/10 p-8 rounded-3xl bg-white/5"><svg class="w-8 h-8 text-amber-400 mb-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#file-search"></use></svg><h3 class="font-serif text-2xl mb-4">Rastreabilidade</h3><p class="text-slate-300 leading-relaxed">Organização das fontes, critérios e limitações para permitir a conferência das análises.</p></div>
+<div class="border border-white/10 p-8 rounded-3xl bg-white/5"><svg class="w-8 h-8 text-amber-400 mb-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#scale"></use></svg><h3 class="font-serif text-2xl mb-4">Independência técnica</h3><p class="text-slate-300 leading-relaxed">Conclusões fundamentadas nos elementos examinados, sem promessa de resultado judicial.</p></div>
 </div></div></section>
 
 <!-- Atuação Técnica Sob Critério Estratégico -->
@@ -687,25 +692,25 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             </div>
 
             <div class="space-y-4">
-                <div class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this)}">
-                    <div class="flex justify-between items-center"><h4 class="font-bold text-slate-900 pr-4">A Themis M.A assina Termo de Confidencialidade (NDA)?</h4><i data-lucide="chevron-down" class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon"></i></div>
+                <details class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors">
+                    <summary class="flex justify-between items-center"><span class="font-bold text-slate-900 pr-4">A Themis M.A assina Termo de Confidencialidade (NDA)?</span><svg class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chevron-down"></use></svg></summary>
                     <div class="faq-content text-slate-600 text-sm font-light">Sim. A segurança e o sigilo das informações dos seus clientes são a nossa prioridade zero. Assinamos Acordos de Confidencialidade (NDA) rigorosos antes da partilha de qualquer documento ou início do diagnóstico técnico.</div>
-                </div>
+                </details>
 
-                <div class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this)}">
-                    <div class="flex justify-between items-center"><h4 class="font-bold text-slate-900 pr-4">O atendimento abrange todo o território nacional?</h4><i data-lucide="chevron-down" class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon"></i></div>
+                <details class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors">
+                    <summary class="flex justify-between items-center"><span class="font-bold text-slate-900 pr-4">O atendimento abrange todo o território nacional?</span><svg class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chevron-down"></use></svg></summary>
                     <div class="faq-content text-slate-600 text-sm font-light">Completamente. Atuamos em âmbito nacional de forma digital, auxiliando escritórios em litígios e processos eletrônicos de todas as comarcas e tribunais do Brasil.</div>
-                </div>
+                </details>
 
-                <div class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this)}">
-                    <div class="flex justify-between items-center"><h4 class="font-bold text-slate-900 pr-4">Qual é o prazo médio de entrega de um parecer ou cálculo?</h4><i data-lucide="chevron-down" class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon"></i></div>
+                <details class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors">
+                    <summary class="flex justify-between items-center"><span class="font-bold text-slate-900 pr-4">Qual é o prazo médio de entrega de um parecer ou cálculo?</span><svg class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chevron-down"></use></svg></summary>
                     <div class="faq-content text-slate-600 text-sm font-light">Os prazos variam conforme o volume documental e a complexidade do litígio. A metodologia prevê alinhamento de cronogramas urgentes, respeitando os prazos processuais dos escritórios parceiros.</div>
-                </div>
+                </details>
 
-                <div class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors" role="button" tabindex="0" aria-expanded="false" onclick="toggleFaq(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFaq(this)}">
-                    <div class="flex justify-between items-center"><h4 class="font-bold text-slate-900 pr-4">Como funciona o Diagnóstico Técnico inicial?</h4><i data-lucide="chevron-down" class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon"></i></div>
+                <details class="border border-slate-200 rounded-2xl p-6 cursor-pointer hover:border-amber-400 transition-colors">
+                    <summary class="flex justify-between items-center"><span class="font-bold text-slate-900 pr-4">Como funciona o Diagnóstico Técnico inicial?</span><svg class="text-amber-600 w-5 h-5 flex-shrink-0 faq-icon" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chevron-down"></use></svg></summary>
                     <div class="faq-content text-slate-600 text-sm font-light">Basta preencher o formulário ao final da página. A equipe entra em contato para compreender o cenário jurídico, avaliar a viabilidade técnica e encaminhar proposta de atuação.</div>
-                </div>
+                </details>
             </div>
         </div>
     </section>
@@ -744,14 +749,14 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                         <div class="space-y-8 md:space-y-10">
                             <a href="https://wa.me/5511978353047" target="_blank" rel="noopener noreferrer" class="flex gap-3 md:gap-5 group cursor-pointer items-center">
                                 <div class="flex-shrink-0 w-10 h-10 md:w-14 md:h-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-amber-600 transition-colors">
-                                    <i data-lucide="phone" class="text-amber-500 group-hover:text-white transition-colors w-4 h-4 md:w-6 md:h-6"></i>
+                                    <svg class="text-amber-500 group-hover:text-white transition-colors w-4 h-4 md:w-6 md:h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#phone"></use></svg>
                                 </div>
                                 <div><p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold mb-1">WhatsApp Corporativo</p><p class="text-base sm:text-lg md:text-xl font-serif group-hover:text-amber-400 transition-colors">+55 (11) 97835-3047</p></div>
                             </a>
 
                             <a href="mailto:contato@themisconsultoriaforense.com.br" class="flex gap-3 md:gap-5 group cursor-pointer items-center">
                                 <div class="flex-shrink-0 w-10 h-10 md:w-14 md:h-14 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-amber-600 transition-colors">
-                                    <i data-lucide="mail" class="text-amber-500 group-hover:text-white transition-colors w-4 h-4 md:w-6 md:h-6"></i>
+                                    <svg class="text-amber-500 group-hover:text-white transition-colors w-4 h-4 md:w-6 md:h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#mail"></use></svg>
                                 </div>
                                 <div><p class="text-[10px] uppercase tracking-widest text-slate-400 font-bold mb-1">E-mail Institucional</p><p class="text-[13px] sm:text-sm md:text-lg font-light group-hover:text-amber-400 transition-colors">contato@&#8203;themisconsultoriaforense.com.br</p></div>
                             </a>
@@ -778,7 +783,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                         </div>
                     </div>
 
-                    <form id="contact-form" action="https://formsubmit.co/ajax/contato@themisconsultoriaforense.com.br" method="POST" class="grid md:grid-cols-2 gap-6">
+                    <form id="contact-form" action="https://formsubmit.co/ajax/contato@themisconsultoriaforense.com.br" method="POST" class="grid lg:grid-cols-2 gap-6">
                         <input type="hidden" name="_subject" value="Novo Contato pelo Site Themis M.A!">
                         <input type="hidden" name="_template" value="table">
                         <input type="hidden" name="_captcha" value="false">
@@ -786,17 +791,17 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
 
                         <div class="space-y-2">
                             <label for="field-advogado-escritorio" class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Advogado / Escritório</label>
-                            <input id="field-advogado-escritorio" type="text" name="Nome_ou_Escritorio" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
+                            <input id="field-advogado-escritorio" type="text" name="Nome_ou_Escritorio" autocomplete="name" maxlength="120" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
                         </div>
 
                         <div class="space-y-2">
                             <label for="field-e-mail-corporativo" class="text-[10px] font-bold uppercase tracking-widest text-slate-500">E-mail Corporativo</label>
-                            <input id="field-e-mail-corporativo" type="email" name="Email_de_Contato" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
+                            <input id="field-e-mail-corporativo" type="email" name="email" autocomplete="email" maxlength="254" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
                         </div>
 
                         <div class="space-y-2">
                             <label for="field-telefone-para-contato" class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Telefone para Contato</label>
-                            <input id="field-telefone-para-contato" type="tel" name="Telefone" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
+                            <input id="field-telefone-para-contato" type="tel" name="Telefone" autocomplete="tel" maxlength="30" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all">
                         </div>
 
                         <div class="space-y-2">
@@ -805,40 +810,42 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                                 <select id="field-area-de-interesse" name="Area_de_Interesse" class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all appearance-none cursor-pointer">
                                     <option>Inteligência Forense para Casos de Alta Complexidade</option>
                                     <option>Auditoria Criminal</option>
+                                    <option>Defesa Penal Econômica</option>
                                     <option>Cálculos Trabalhistas</option>
                                     <option>Análise Contratual</option>
                                     <option>Cível e Indenizações</option>
                                     <option>Auditoria Tributária</option>
                                     <option>Cálculos Financeiros</option>
                                     <option>Família e Sucessões</option>
+                                    <option>Redação Estratégica</option>
                                     <option>Auditoria Processual Estratégica</option>
                                     <option>Risco Patrimonial / Execuções</option>
                                     <option>Outros</option>
                                 </select>
-                                <i data-lucide="chevron-down" class="absolute right-5 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400 pointer-events-none"></i>
+                                <svg class="absolute right-5 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400 pointer-events-none" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#chevron-down"></use></svg>
                             </div>
                         </div>
 
                         <div class="md:col-span-2 space-y-2">
                             <label for="field-descricao-resumida-da-demanda" class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Descrição resumida da demanda</label>
-                            <p class="text-xs text-slate-400">Não inclua documentos, dados sensíveis ou informações protegidas por sigilo nesta etapa. Solicite um canal seguro para compartilhamento.</p><textarea id="field-descricao-resumida-da-demanda" name="Mensagem" rows="4" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all resize-none"></textarea>
+                            <p class="text-xs text-slate-400">Não inclua documentos, dados sensíveis ou informações protegidas por sigilo nesta etapa. Solicite um canal seguro para compartilhamento.</p><textarea id="field-descricao-resumida-da-demanda" name="Mensagem" rows="4" maxlength="2000" required class="w-full px-5 py-4 bg-[#F8F9FA] border border-slate-200 rounded-2xl focus:outline-none focus:border-amber-500 focus:bg-white transition-all resize-none"></textarea>
                         </div>
 
                         <div class="md:col-span-2 pt-2">
                             <button type="submit" class="w-full py-5 bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-2xl font-bold hover:from-amber-600 hover:to-amber-700 transition-all duration-300 shadow-xl shadow-slate-900/10 flex items-center justify-center gap-3 group">
-                                <span>Enviar para Consultoria Especializada</span> <i data-lucide="send" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                                <span>Enviar para Consultoria Especializada</span> <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#send"></use></svg>
                             </button>
                             <p class="text-[11px] text-slate-400 text-center mt-4 font-light">
-                                Ao enviar, você concorda com o tratamento dos seus dados conforme a nossa <a href="/privacidade.html" class="underline hover:text-amber-600">Política de Privacidade</a>.
+                                Usamos seus dados para responder à solicitação. Consulte nossa <a href="/privacidade.html" class="underline hover:text-amber-600">Política de Privacidade</a>.
                             </p>
                         </div>
                     </form>
 
-                    <div id="form-success" role="status" class="hidden mt-6 p-5 bg-green-50/80 text-green-700 rounded-2xl text-center font-medium border border-green-200 backdrop-blur-sm flex items-center justify-center gap-3">
-                        <i data-lucide="check-circle-2" class="w-5 h-5"></i> Solicitação enviada com sucesso. A nossa equipe técnica entrará em contato.
+                    <div id="form-success" role="status" hidden class="mt-6 p-5 bg-green-50/80 text-green-700 rounded-2xl text-center font-medium border border-green-200 backdrop-blur-sm flex items-center justify-center gap-3">
+                        <svg class="w-5 h-5" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#check-circle-2"></use></svg> Solicitação enviada com sucesso. A nossa equipe técnica entrará em contato.
                     </div>
 
-                    <div id="form-error" role="alert" class="hidden mt-6 p-5 bg-red-50/80 text-red-700 rounded-2xl text-center font-medium border border-red-200 backdrop-blur-sm">
+                    <div id="form-error" role="alert" hidden class="mt-6 p-5 bg-red-50/80 text-red-700 rounded-2xl text-center font-medium border border-red-200 backdrop-blur-sm">
                         Não foi possível enviar a solicitação neste momento. Tente novamente ou entre em contato pelo WhatsApp.
                     </div>
                 </div>
@@ -846,32 +853,32 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         </div>
     </section>
 
+    </main>
+
     <!-- Rodapé -->
     <footer class="navy-bg text-white py-10 border-t border-white/10">
         <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div>
-                <p class="font-serif text-2xl">Themis M.A</p>
-                <p class="text-[10px] uppercase tracking-[0.3em] text-amber-500 font-bold mt-1">Consultoria Forense</p>
+            <div class="footer-brand">
+                <img src="/assets/img/themis-logo-96.webp" alt="" width="64" height="64" loading="lazy">
+                <div>
+                    <p class="font-serif text-2xl">Themis M.A</p>
+                    <p class="text-[10px] uppercase tracking-[0.3em] text-amber-500 font-bold mt-1">Consultoria Forense</p>
+                </div>
             </div>
             <div class="text-sm text-slate-400 text-center md:text-right">
                 <p>Inteligência Forense para Casos de Alta Complexidade.<br>
                 Atuação nacional com sigilo técnico e estratégico.</p>
                 <p class="mt-3 text-xs space-x-4">
-                    <a href="https://crimeeconomico.themisconsultoriaforense.com.br/" class="underline hover:text-amber-400">Defesa Penal Econômica</a>
+                    <a href="#defesa-penal-economica" class="underline hover:text-amber-400">Defesa Penal Econômica</a>
                     <a href="/privacidade.html" class="underline hover:text-amber-400">Política de Privacidade</a>
+                    <button type="button" data-cookie-settings class="underline hover:text-amber-400">Preferências de cookies</button>
                 </p>
             </div>
         </div>
+        <a href="https://wa.me/5511978353047" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="WhatsApp">WhatsApp</a>
     </footer>
 
-    <!-- WhatsApp flutuante -->
-    <a href="https://wa.me/5511978353047" target="_blank" rel="noopener noreferrer" class="whatsapp-float fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-transform" aria-label="WhatsApp">
-        <i data-lucide="phone" class="w-7 h-7"></i>
-    </a>
-
     <script>
-        document.addEventListener("DOMContentLoaded", () => { if (window.lucide) lucide.createIcons(); });
-
         const menuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         const mobileLinks = document.querySelectorAll('.mobile-link');
@@ -879,23 +886,30 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         if (menuBtn && mobileMenu) {
             menuBtn.addEventListener('click', () => {
                 mobileMenu.classList.toggle('hidden');
-                menuBtn.setAttribute('aria-expanded', String(!mobileMenu.classList.contains('hidden')));
+                const open = !mobileMenu.classList.contains('hidden');
+                menuBtn.setAttribute('aria-expanded', String(open));
+                menuBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
             });
         }
+
+        function closeMenu() {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            menuBtn.setAttribute('aria-label', 'Abrir menu');
+        }
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+                closeMenu();
+                menuBtn.focus();
+            }
+        });
 
         mobileLinks.forEach(link => {
             link.addEventListener('click', () => {
-                if (mobileMenu) mobileMenu.classList.add('hidden');
-                if (menuBtn) menuBtn.setAttribute('aria-expanded','false');
+                closeMenu();
             });
         });
-
-        function toggleFaq(element) {
-            const content = element.querySelector('.faq-content');
-            const icon = element.querySelector('.faq-icon');
-            if (content) { content.classList.toggle('open'); element.setAttribute('aria-expanded', String(content.classList.contains('open'))); }
-            if (icon) icon.classList.toggle('open');
-        }
 
         const form = document.getElementById('contact-form');
         const success = document.getElementById('form-success');
@@ -908,27 +922,30 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                 const submit = form.querySelector('button[type=submit]');
                 if (submit.disabled) return;
                 submit.disabled = true;
+                success.hidden = true;
+                error.hidden = true;
                 const formData = new FormData(form);
 
                 try {
                     const response = await fetch(form.action, {
                         method: 'POST',
                         body: formData,
-                        headers: { 'Accept': 'application/json' }
+                        headers: { 'Accept': 'application/json' },
+                        signal: AbortSignal.timeout(15000)
                     });
 
                     const result = await response.json();
                     if (response.ok && (result.success === true || result.success === "true")) {
                         form.reset();
-                        if (success) success.classList.remove('hidden');
-                        if (error) error.classList.add('hidden');
+                        if (success) success.hidden = false;
+                        if (error) error.hidden = true;
                     } else {
-                        if (error) error.classList.remove('hidden');
-                        if (success) success.classList.add('hidden');
+                        if (error) error.hidden = false;
+                        if (success) success.hidden = true;
                     }
                 } catch (e) {
-                    if (error) error.classList.remove('hidden');
-                    if (success) success.classList.add('hidden');
+                    if (error) error.hidden = false;
+                    if (success) success.hidden = true;
                 } finally { submit.disabled = false; }
             });
         }
