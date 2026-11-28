@@ -129,6 +129,29 @@
         .faq-icon { transition: transform .3s ease; }
         .faq-icon.open { transform: rotate(180deg); }
     </style>
+<style id="themis-v2">
+:root{color-scheme:dark;--gold:#d4af69;--ink:#0b0b0b;--panel:#171717}
+body{background:var(--ink)!important;color:#eee9df!important}
+header,.navy-bg,footer{background:#080808!important}
+section{background:#101010!important;scroll-margin-top:110px}
+section:nth-of-type(even){background:#151515!important}
+section [class*="bg-white"],section [class*="bg-slate-50"],section [class*="bg-amber-50"]{background:#1b1b1b!important}
+section [class*="text-slate-9"],section [class*="text-slate-8"],section [class*="text-slate-7"]{color:#f4efe5!important}
+section [class*="text-slate-6"],section [class*="text-slate-5"]{color:#c3bfb7!important}
+section [class*="text-amber-6"],section [class*="text-amber-7"],.accent-gold{color:var(--gold)!important}
+section [class*="border-slate-"]{border-color:#39332a!important}
+section [class*="shadow-"]{box-shadow:none}
+#inicio{background:radial-gradient(ellipse at 80% 40%,#302619 0%,#101010 55%,#080808 100%)!important}
+#inicio>.absolute{display:none}
+#inicio h1{letter-spacing:-.035em}
+.gradient-text{background:linear-gradient(120deg,#f0d59b,#b68a42);background-clip:text;-webkit-background-clip:text}
+#inicio a:first-child,header nav a:last-child{background:linear-gradient(110deg,#e5c586,#b88d46)!important;color:#101010!important}
+.card-hover{border-radius:12px!important}
+.card-hover:hover{border-color:var(--gold)!important;box-shadow:0 12px 35px #0005!important}
+input,textarea,select{background:#171717!important;color:#f4efe5!important;border-color:#65543b!important}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 
 <body class="bg-[#F8F9FA] text-slate-800 selection:bg-amber-200 selection:text-amber-900">
@@ -189,8 +212,8 @@
                 </span>
 
                 <h1 class="text-5xl lg:text-7xl mb-8 leading-[1.1] text-slate-900">
-                    Precisão Técnica <br>para a sua <br>
-                    <span class="gradient-text italic font-bold">Vitória Processual.</span>
+                    Inteligência Forense <br>para fortalecer <br>
+                    <span class="gradient-text italic font-bold">sua estratégia.</span>
                 </h1>
 
                 <div class="mb-6">
@@ -203,7 +226,7 @@
                 </div>
 
                 <p class="text-lg lg:text-xl text-slate-600 mb-10 max-w-xl leading-relaxed font-light">
-                    Parceira estratégica exclusiva para advogados e escritórios de advocacia. Transformamos dados complexos em provas incontestáveis e argumentos decisivos.
+                    Parceira estratégica exclusiva para advogados e escritórios de advocacia. Transformamos dados complexos em análises fundamentadas para apoiar decisões estratégicas.
                 </p>
 
                 <div class="flex flex-wrap gap-5">
@@ -803,7 +826,7 @@
     </a>
 
     <script>
-        lucide.createIcons();
+        if (window.lucide) lucide.createIcons();
 
         const menuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
