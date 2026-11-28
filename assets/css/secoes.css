@@ -1,0 +1,192 @@
+/* ==========================================================================
+   Seções em HTML no padrão Themis (substituem as artes com texto embutido).
+   Escuro, dourado contido, Playfair nos títulos, Inter no texto.
+   ========================================================================== */
+:root {
+    --ts-gold: #e3bd6a;
+    --ts-gold-light: #f0d18a;
+    --ts-ivory: #f4efe5;
+    --ts-muted: #c5bba8;
+    --ts-line: rgba(227, 189, 106, .28);
+    --ts-line-strong: rgba(227, 189, 106, .55);
+}
+
+/* ---------- Estátua da Justiça no fundo da página ---------- */
+body::before {
+    content: "";
+    position: fixed;
+    z-index: 0;
+    left: 0;
+    top: 90px;
+    height: calc(100vh - 90px);
+    height: calc(100dvh - 90px);
+    aspect-ratio: 255 / 887;
+    max-width: 34vw;
+    background: url("/assets/img/estatua-justica.webp") left top / 100% 100% no-repeat;
+    opacity: .42;
+    pointer-events: none;
+    -webkit-mask-image: linear-gradient(to right, #000 40%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 12%, #000 78%, transparent 100%);
+    -webkit-mask-composite: source-in;
+    mask-image: linear-gradient(to right, #000 40%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 12%, #000 78%, transparent 100%);
+    mask-composite: intersect;
+}
+main, footer { position: relative; z-index: 1; }
+
+/* ---------- Estrutura comum ---------- */
+main section.ts:not(#_) {
+    position: relative;
+    padding: clamp(56px, 7vw, 96px) 0 !important;
+    background: transparent !important;
+    scroll-margin-top: 96px;
+}
+.ts-inner { width: min(1200px, 100%); margin: 0 auto; padding: 0 24px; }
+.ts-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 40px; margin-bottom: 40px; }
+.ts-head-center { justify-content: center; text-align: center; }
+.ts-head-center .ts-lede { margin-left: auto; margin-right: auto; }
+.ts-eyebrow { margin: 0 0 10px; color: var(--ts-gold) !important; font-size: .72rem; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; }
+.ts-title {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    font-size: clamp(2rem, 4.2vw, 3.25rem);
+    line-height: 1.12;
+    color: var(--ts-ivory) !important;
+    text-wrap: balance;
+}
+.ts-title em, .ts-feature h3 em {
+    font-style: italic;
+    background: linear-gradient(180deg, #fbe7b0, #e3bd6a 55%, #b5852f);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.ts-lede { margin: 14px 0 0; max-width: 56ch; color: var(--ts-muted) !important; font-size: 1.05rem; line-height: 1.6; }
+.ts-body { margin: 0 0 14px; max-width: 62ch; color: var(--ts-muted) !important; font-size: 1.05rem; line-height: 1.7; }
+.ts-body strong { color: var(--ts-gold-light); font-weight: 600; }
+
+/* ---------- Botões ---------- */
+.ts-btn {
+    display: inline-flex; align-items: center; gap: 10px; min-height: 46px; padding: 0 20px;
+    border: 1px solid var(--ts-gold); border-radius: 999px;
+    color: var(--ts-gold) !important; font-weight: 600; font-size: .92rem; white-space: nowrap;
+    transition: background-color .2s, color .2s;
+}
+.ts-btn:hover, .ts-btn:focus-visible { background: var(--ts-gold); color: #160f05 !important; outline: none; }
+.ts-btn-solid { background: linear-gradient(100deg, #e6c584, #b88d46); color: #160f05 !important; border-color: transparent; }
+.ts-btn-solid:hover, .ts-btn-solid:focus-visible { background: var(--ts-gold-light); }
+
+/* ---------- Cartões ---------- */
+.ts-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.ts-grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.ts-grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.ts-card {
+    position: relative; display: flex; flex-direction: column; gap: 10px; padding: 26px 22px 24px;
+    border: 1px solid var(--ts-line); border-radius: 14px;
+    background: linear-gradient(180deg, rgba(38, 27, 12, .78), rgba(16, 11, 6, .86));
+    transition: border-color .25s, transform .25s;
+}
+.ts-card::before {
+    content: ""; position: absolute; left: 22px; right: 22px; top: -1px; height: 1px;
+    background: linear-gradient(90deg, transparent, var(--ts-gold), transparent); opacity: .7;
+}
+.ts-card:hover { border-color: var(--ts-line-strong); transform: translateY(-3px); }
+.ts-icon {
+    display: inline-flex; flex: none; align-items: center; justify-content: center; width: 46px; height: 46px;
+    border-radius: 12px; border: 1px solid var(--ts-line); color: var(--ts-gold); background: rgba(227, 189, 106, .06);
+}
+.ts-card h3 { margin: 6px 0 0; font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.2rem; line-height: 1.25; color: var(--ts-ivory) !important; }
+.ts-card p { margin: 0; color: var(--ts-muted) !important; font-size: .95rem; line-height: 1.6; }
+.ts-card-link { margin-top: auto; padding-top: 10px; color: var(--ts-gold) !important; font-size: .85rem; font-weight: 600; border-top: 1px solid var(--ts-line); }
+.ts-card-link:hover { color: var(--ts-gold-light) !important; }
+
+/* ---------- Faixa de destaque (vinho) ---------- */
+.ts-feature {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; margin-top: 22px; padding: 26px 28px;
+    border: 1px solid var(--ts-line-strong); border-radius: 16px;
+    background: linear-gradient(100deg, rgba(84, 18, 14, .6), rgba(30, 12, 8, .66) 60%, rgba(16, 11, 6, .76));
+    scroll-margin-top: 110px;
+}
+.ts-feature-icon { flex: none; color: var(--ts-gold); }
+.ts-feature-text { flex: 1 1 320px; min-width: 0; }
+.ts-feature h3 { margin: 0 0 8px; font-family: 'Playfair Display', serif; font-weight: 600; font-size: clamp(1.35rem, 2.4vw, 1.8rem); color: var(--ts-ivory) !important; }
+.ts-feature p { margin: 0; color: var(--ts-ivory) !important; opacity: .86; line-height: 1.6; }
+.ts-checks { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px 24px; }
+.ts-checks li { display: flex; align-items: flex-start; gap: 10px; color: var(--ts-ivory); font-size: .95rem; line-height: 1.45; }
+.ts-checks svg { flex: none; margin-top: 1px; color: var(--ts-gold); }
+
+/* ---------- Identidade ---------- */
+.ts-identity { display: flex; align-items: center; gap: clamp(24px, 5vw, 56px); margin-bottom: 40px; }
+.ts-identity img { width: clamp(120px, 16vw, 200px); height: auto; border-radius: 50%; box-shadow: 0 0 40px rgba(212, 160, 60, .25); }
+
+/* ---------- Metodologia / Protocolo ---------- */
+.ts-step { padding-top: 30px; }
+.ts-num {
+    font-family: 'Playfair Display', serif; font-weight: 600; font-size: 2.4rem; line-height: 1;
+    background: linear-gradient(180deg, #fbe7b0, #b5852f); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+}
+.ts-step .ts-num { position: absolute; top: 22px; right: 22px; opacity: .85; }
+.ts-proto {
+    display: flex; align-items: center; gap: 16px; padding: 20px 22px;
+    border: 1px solid var(--ts-line); border-radius: 14px; background: linear-gradient(180deg, rgba(38, 27, 12, .78), rgba(16, 11, 6, .86));
+}
+.ts-proto .ts-num { font-size: 1.7rem; min-width: 2.2ch; }
+.ts-proto h3 { margin: 0; font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.1rem; line-height: 1.3; color: var(--ts-ivory) !important; }
+
+/* ---------- Impacto ---------- */
+.ts-case-top { display: flex; align-items: center; gap: 12px; margin-bottom: 6px; }
+.ts-case-top h3 { margin: 0; font-size: 1.1rem; }
+.ts-label { margin-top: 8px !important; color: var(--ts-gold) !important; font-size: .7rem !important; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+.ts-result { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--ts-line); }
+.ts-result .ts-label { margin-top: 0 !important; }
+.ts-result-text { margin-top: 4px !important; font-family: 'Playfair Display', serif; font-style: italic; font-weight: 600; font-size: 1.15rem !important; line-height: 1.3 !important; color: var(--ts-ivory) !important; }
+
+/* ---------- Diretoria técnica ---------- */
+.ts-authority { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.ts-photo { margin: 0; position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--ts-line-strong); box-shadow: 0 0 50px rgba(212, 160, 60, .18); }
+.ts-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%; }
+.ts-authority .ts-title { margin-bottom: 22px; }
+.ts-badge { display: inline-flex; align-items: center; gap: 14px; margin-top: 10px; padding: 14px 22px 14px 14px; border: 1px solid var(--ts-line-strong); border-radius: 999px; background: rgba(38, 27, 12, .7); }
+.ts-badge-title { margin: 0; font-family: 'Playfair Display', serif; font-weight: 600; font-size: 1.1rem; color: var(--ts-ivory) !important; }
+.ts-badge-sub { margin: 2px 0 0; font-style: italic; font-size: .88rem; color: var(--ts-muted) !important; }
+
+/* ---------- Atuação ---------- */
+.ts-statement {
+    max-width: 900px; margin: 0 auto; padding: clamp(32px, 5vw, 56px) clamp(20px, 5vw, 56px); text-align: center;
+    border: 1px solid var(--ts-line-strong); border-radius: 20px;
+    background: radial-gradient(ellipse at top, rgba(120, 78, 28, .28), rgba(16, 11, 6, .8) 70%);
+}
+.ts-statement .ts-title { margin-bottom: 18px; }
+.ts-statement .ts-body { margin: 0 auto; }
+
+/* ---------- Contato: e-mail sem quebrar no meio da palavra ---------- */
+#contato a[href^="mailto"], #contato a[href^="mailto"] * { overflow-wrap: normal; word-break: normal; }
+
+/* ---------- Responsivo ---------- */
+@media (max-width: 1023px) {
+    .ts-grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ts-grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ts-checks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .ts-authority { grid-template-columns: 1fr; }
+    .ts-photo { max-width: 420px; }
+}
+@media (max-width: 640px) {
+    main section.ts:not(#_) { padding: 44px 0 !important; }
+    .ts-inner { padding: 0 18px; }
+    .ts-head { margin-bottom: 26px; }
+    .ts-grid-3, .ts-grid-4, .ts-checks { grid-template-columns: 1fr; }
+    .ts-grid { gap: 12px; }
+    .ts-card:not(.ts-case):not(.ts-step) { display: grid; grid-template-columns: 46px 1fr; column-gap: 16px; row-gap: 6px; padding: 20px 18px; }
+    .ts-card:not(.ts-case):not(.ts-step) .ts-icon { grid-row: span 2; }
+    .ts-card:not(.ts-case):not(.ts-step) h3 { margin: 0; align-self: center; }
+    .ts-card:not(.ts-case):not(.ts-step) p, .ts-card-link { grid-column: 2; }
+    .ts-feature { padding: 22px 20px; }
+    .ts-btn { width: 100%; justify-content: center; white-space: normal; text-align: center; }
+    .ts-identity { flex-direction: column; text-align: center; gap: 18px; }
+    .ts-identity .ts-lede { margin-left: auto; margin-right: auto; }
+    .ts-badge { border-radius: 16px; }
+    body::before { top: 72px; height: calc(100vh - 72px); height: calc(100dvh - 72px); max-width: 62vw; opacity: .17; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .ts-card { transition: none; }
+    .ts-card:hover { transform: none; }
+}
