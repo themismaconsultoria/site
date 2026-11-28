@@ -135,3 +135,15 @@ a.whatsapp-footer svg{ width: 34px; height: 34px; }
     a.whatsapp-footer svg{ width: 32px; height: 32px; }
 }
 @media (prefers-reduced-motion: reduce) { a.whatsapp-footer{ animation: none; } }
+
+/* Declaração institucional no rodapé */
+.footer-legal {
+    max-width: 880px;
+    margin: 28px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(227, 189, 106, .18);
+    color: #9d9384;
+    font-size: .75rem;
+    line-height: 1.6;
+    text-align: center;
+}
