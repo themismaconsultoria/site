@@ -209,7 +209,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             .banner-intro p { font-size: .95rem; }
         }
 
-        #sobre.institutional-art-section, #autoridade.institutional-art-section, #demandas.institutional-art-section {
+        #sobre.institutional-art-section, #autoridade.institutional-art-section, #demandas.institutional-art-section, #especialidades.institutional-art-section {
             padding: clamp(20px, 3vw, 40px) 0;
             background: radial-gradient(ellipse at center, #191209, #100e0c 78%) !important;
         }
@@ -220,10 +220,14 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                         linear-gradient(to bottom, transparent, #000 1.3%, #000 97.5%, transparent);
             mask-composite: intersect;
         }
-        .institutional-art-text { width: min(calc(100% - 32px), 830px); margin: 9px auto 0; color: #e0d5c5; }
-        .institutional-art-text summary { width: fit-content; margin: 0 auto; padding: 8px; cursor: pointer; color: #edc882; }
-        .institutional-art-text div { padding: 12px 0; line-height: 1.6; }
-        .institutional-art-text p + p, .institutional-art-text h3 { margin-top: 12px; }
+        .institutional-art-transcript { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+        .specialty-art-layout { width: min(100%, 1440px); position: relative; margin: 0 auto; }
+        .specialty-hotspot { position: absolute; display: block; min-height: 24px; border-radius: 999px; }
+        .specialty-hotspot:hover, .specialty-hotspot:focus-visible { outline: 2px solid #f8d87d; outline-offset: 2px; }
+        .specialty-analysis { left: 79%; top: 9%; width: 19%; height: 7.6%; }
+        .specialty-defense { left: 13%; top: 42.8%; width: 19%; height: 5%; }
+        .specialty-diagnosis { left: 75%; top: 82.6%; width: 20%; height: 7.6%; }
+        #defesa-penal-economica { top: 78%; left: 20%; scroll-margin-top: 105px; }
     </style>
 </head>
 
@@ -314,9 +318,8 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         <h2 id="sobre-titulo-arte" class="institutional-art-heading">A Nossa Identidade</h2>
         <img class="institutional-full-art" src="/assets/img/identidade-institucional.webp"
              alt="A Nossa Identidade da THEMIS M.A Consultoria Forense" width="1675" height="939" loading="lazy" decoding="async">
-        <details class="institutional-art-text">
-            <summary>Ler o texto da arte</summary>
-            <div>
+        <div class="institutional-art-transcript">
+<div>
                 <p>Apoiando demandas com rigor metodológico e inteligência forense.</p>
                 <h3>A Missão</h3>
                 <p>Oferecer análises técnicas fundamentadas para apoiar a advocacia em demandas de alta complexidade, com rigor metodológico e clareza.</p>
@@ -325,7 +328,7 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                 <h3>Público-alvo</h3>
                 <p>Advogados e escritórios que necessitam de pareceres técnicos, auditorias profundas e cálculos rigorosos para fortalecer e blindar as suas demandas.</p>
             </div>
-        </details>
+                </div>
     </section>
 
     <!-- Quando a THEMIS é acionada -->
@@ -333,9 +336,8 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         <h2 id="demandas-titulo" class="institutional-art-heading">Quando contar com inteligência forense</h2>
         <img class="institutional-full-art demandas-art" src="/assets/img/demandas-estrategicas.webp"
              alt="Demandas Estratégicas da THEMIS M.A Consultoria Forense" width="1675" height="939" loading="lazy" decoding="async">
-        <details class="institutional-art-text">
-            <summary>Ler o texto da arte</summary>
-            <div>
+        <div class="institutional-art-transcript">
+<div>
                 <p>Estrutura técnica especializada para litígios de elevada complexidade jurídica, financeira, patrimonial e probatória.</p>
                 <h3>Litígios Complexos</h3>
                 <p>Processos com elevado volume documental, provas técnicas e riscos patrimoniais relevantes.</p>
@@ -355,90 +357,39 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
                     <li>Riscos patrimoniais não identificados</li>
                 </ul>
             </div>
-        </details>
+                </div>
     </section>
 
     <!-- Áreas de Especialização -->
-    <section id="especialidades" class="py-24 bg-slate-50 border-y border-slate-200/60">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
-                <div class="max-w-2xl">
-                    <span class="text-amber-600 font-bold tracking-[0.2em] text-[10px] uppercase mb-3 block">Os Nossos Serviços</span>
-                    <h2 class="text-4xl lg:text-5xl font-serif text-slate-900 mb-4">Áreas de Especialização</h2>
-                    <p class="text-slate-500 text-lg">Oito vertentes de suporte técnico desenhadas exclusivamente para a advocacia de alto padrão.</p>
-                </div>
-                <a href="#contato" class="hidden md:flex items-center gap-2 text-sm font-bold text-slate-900 hover:text-amber-600 transition border-b-2 border-transparent hover:border-amber-600 pb-1">
-                    Solicitar Análise Específica <svg class="w-4 h-4" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"></use></svg>
-                </a>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#shield-alert"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Auditoria Criminal</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Mapeamento de nulidades processuais e análise crítica rigorosa de provas telemáticas e digitais.</p>
-                    <a href="#defesa-penal-economica" class="inline-flex items-center gap-1 text-xs font-bold text-amber-600 hover:text-amber-700 mt-4">
-                        Defesa em Lavagem de Capitais e Org. Criminosa <svg class="w-3 h-3" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#arrow-right"></use></svg>
-                    </a>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#calculator"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Cálculos Trabalhistas</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Elaboração impecável de liquidações de sentenças e cálculos complexos para petições iniciais.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#file-check"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Análise Contratual</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Revisão minuciosa de cláusulas, gestão estratégica de riscos e redação para operações de M&A.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#gavel"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Cível e Indenizações</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Apuramento exato de danos materiais, lucros cessantes e valoração de ativos em disputas cíveis.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#landmark"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Auditoria Tributária</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Identificação cirúrgica de créditos, análise de autos de infração e suporte em defesas fiscais.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#trending-up"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Cálculos Financeiros</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Revisão de juros bancários, atualização de débitos e perícias contábeis de alta complexidade.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#users-2"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Família e Sucessões</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Investigação de ocultação patrimonial e cálculos detalhados para partilhas e inventários litigiosos.</p>
-                </div>
-
-                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm card-hover relative overflow-hidden group">
-                    <div class="absolute top-0 left-0 w-1 h-0 bg-amber-500 transition-all duration-300 group-hover:h-full"></div>
-                    <div class="bg-amber-50 w-12 h-12 rounded-xl flex items-center justify-center mb-6"><svg class="text-amber-600 w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#pen-tool"></use></svg></div>
-                    <h3 class="text-xl font-bold mb-3 font-serif">Redação Estratégica</h3>
-                    <p class="text-sm text-slate-500 leading-relaxed font-light">Minutas de recursos para instâncias superiores fundamentadas exclusivamente em auditorias forenses.</p>
-                </div>
-            </div>
-            <aside id="defesa-penal-economica" aria-labelledby="titulo-defesa-penal" class="service-spotlight">
-                <div>
-                    <h3 id="titulo-defesa-penal" class="text-2xl font-serif">Defesa Penal Econômica</h3>
-                    <p class="text-slate-300 leading-relaxed">Suporte técnico à advocacia em casos de lavagem de capitais e organização criminosa, com análise documental e probatória.</p>
-                </div>
-                <a href="#contato" class="service-contact">Solicitar diagnóstico técnico</a>
-            </aside>
+    <section id="especialidades" class="institutional-art-section" aria-labelledby="especialidades-titulo">
+        <h2 id="especialidades-titulo" class="institutional-art-heading">Áreas de Especialização</h2>
+        <div class="specialty-art-layout">
+            <img class="institutional-full-art demandas-art" src="/assets/img/especialidades-institucional.webp"
+                 alt="Oito áreas de especialização da THEMIS M.A e suporte técnico em Defesa Penal Econômica" width="1536" height="1024" loading="lazy" decoding="async">
+            <a class="specialty-hotspot specialty-analysis" href="#contato" aria-label="Solicitar Análise Específica"></a>
+            <a class="specialty-hotspot specialty-defense" href="#defesa-penal-economica" aria-label="Defesa em Lavagem de Capitais e Organização Criminosa"></a>
+            <h3 id="defesa-penal-economica" class="institutional-art-heading">Defesa Penal Econômica</h3>
+            <a class="specialty-hotspot specialty-diagnosis" href="#contato" aria-label="Solicitar Diagnóstico Técnico"></a>
+        </div>
+        <div class="institutional-art-transcript">
+            <p>Oito vertentes de suporte técnico desenhadas exclusivamente para a advocacia de alto padrão.</p>
+            <h3>Auditoria Criminal</h3>
+            <p>Mapeamento de nulidades processuais e análise crítica rigorosa de provas telemáticas e digitais.</p>
+            <h3>Cálculos Trabalhistas</h3>
+            <p>Elaboração impecável de liquidações de sentenças e cálculos complexos para petições iniciais.</p>
+            <h3>Análise Contratual</h3>
+            <p>Revisão minuciosa de cláusulas, gestão estratégica de riscos e redação para operações de M&A.</p>
+            <h3>Cível e Indenizações</h3>
+            <p>Apuramento exato de danos materiais, lucros cessantes e valoração de ativos em disputas cíveis.</p>
+            <h3>Auditoria Tributária</h3>
+            <p>Identificação cirúrgica de créditos, análise de autos de infração e suporte em defesas fiscais.</p>
+            <h3>Cálculos Financeiros</h3>
+            <p>Revisão de juros bancários, atualização de débitos e perícias contábeis de alta complexidade.</p>
+            <h3>Família e Sucessões</h3>
+            <p>Investigação de ocultação patrimonial e cálculos detalhados para partilhas e inventários litigiosos.</p>
+            <h3>Redação Estratégica</h3>
+            <p>Minutas de recursos para instâncias superiores fundamentadas exclusivamente em auditorias forenses.</p>
+            <p>Suporte técnico à advocacia em casos de lavagem de capitais e organização criminosa, com análise documental e probatória.</p>
         </div>
     </section>
 
@@ -539,15 +490,14 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
         <h2 id="autoridade-titulo-arte" class="institutional-art-heading">Excelência por trás dos laudos</h2>
         <img class="institutional-full-art" src="/assets/img/diretoria-institucional.webp"
              alt="Diretoria Técnica da THEMIS M.A Consultoria Forense" width="1675" height="939" loading="lazy" decoding="async">
-        <details class="institutional-art-text">
-            <summary>Ler o texto da arte</summary>
-            <div>
+        <div class="institutional-art-transcript">
+<div>
                 <p>Com uma atuação fundamentada na precisão científica e legal, a THEMIS M.A foi desenhada para preencher a lacuna de <strong>suporte pericial de alto nível</strong> exigido pela advocacia moderna.</p>
                 <p>O nosso compromisso não é apenas entregar cálculos ou relatórios, mas sim construir <strong>teses robustas</strong> em conjunto com o advogado, garantindo total <strong>segurança jurídica</strong> em <strong>litígios complexos</strong>, auditorias preventivas e consultorias empresariais.</p>
                 <h3>Perícia Forense Especializada</h3>
                 <p>Comprometimento com o rigor material</p>
             </div>
-        </details>
+                </div>
     </section>
 
    <!-- Reconhecimento do Mercado -->
