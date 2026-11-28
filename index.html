@@ -209,41 +209,16 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             .banner-intro p { font-size: .95rem; }
         }
 
-        #sobre.institutional-section, #autoridade.institutional-section {
-            padding: clamp(42px, 6vw, 88px) 0;
-            background: radial-gradient(ellipse at 28% 10%, #21180e, #11100e 65%) !important;
-            color: #f4e9d8;
+        #sobre.institutional-art-section, #autoridade.institutional-art-section {
+            padding: clamp(20px, 3vw, 40px) 0;
+            background: radial-gradient(ellipse at center, #191209, #100e0c 78%) !important;
         }
-        .institutional-section h2 { font-size: clamp(2.25rem, 4.4vw, 4rem); line-height: 1.08; }
-        .institutional-section h2 em, .technical-body strong { color: #e9bd72; }
-        .identity-masthead { display: grid; grid-template-columns: minmax(160px, 285px) 1fr; gap: clamp(32px, 6vw, 86px); align-items: center; max-width: 1010px; margin: 0 auto 38px; }
-        .identity-masthead img { width: 100%; height: auto; border-radius: 50%; box-shadow: 0 0 40px #bd85292b; }
-        .identity-masthead p { margin-top: 20px; padding: 15px 0 15px 18px; border-left: 3px solid #bb8b42; color: #e8d8bf; font-size: clamp(1rem, 1.8vw, 1.3rem); }
-        .identity-cards { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
-        .identity-card { padding: 26px 23px; border: 1px solid #93662f; border-radius: 17px; text-align: center; background: linear-gradient(165deg,#221b12,#14110d 64%); }
-        .institutional-icon { display: grid; place-items: center; flex: 0 0 52px; width: 52px; height: 52px; border: 1px solid #a87736; border-radius: 13px; color: #eac078; background: #282014; }
-        .identity-card .institutional-icon { margin: 0 auto 14px; }
-        .identity-card h3 { display: inline-block; padding: 4px 17px; border-radius: 5px; background: linear-gradient(105deg,#a97632,#edce91,#bc8a43); color: #1b1209; font-size: 1.45rem; }
-        .identity-card p { margin-top: 14px; color: #e0d5c5; line-height: 1.62; }
-        .technical-layout { display: grid; grid-template-columns: minmax(0, 38%) minmax(0, 62%); overflow: hidden; }
-        .technical-portrait { position: relative; min-height: 490px; overflow: hidden; }
-        .technical-portrait img { position: absolute; top: -3%; left: -7%; width: 285%; height: 106%; max-width: none; object-fit: cover; object-position: left 13%; }
-        .technical-portrait::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 68%, #15120e), linear-gradient(0deg, #15120e, transparent 22%); }
-        .technical-copy { padding: clamp(22px, 3.5vw, 54px) clamp(16px, 3vw, 46px); background: #15120e; }
-        .technical-label { color: #edc882; font-weight: 700; text-transform: uppercase; letter-spacing: .13em; margin-bottom: 12px; }
-        .technical-body { border-top: 1px solid #9b7036; margin-top: 19px; padding-top: 15px; }
-        .technical-body p { padding-left: 13px; border-left: 2px solid #ab7937; margin-bottom: 16px; color: #e0d5c5; line-height: 1.65; }
-        .technical-seal { display: flex; align-items: center; gap: 13px; padding: 12px; border: 1px solid #906534; border-radius: 13px; color: #edca8e; }
-        .technical-seal h3 { font-size: 1.25rem; }
-        .technical-seal p { color: #e0d5c5; font-size: .9rem; }
-        @media (max-width: 767px) {
-            .identity-masthead, .identity-cards, .technical-layout { grid-template-columns: 1fr; }
-            .identity-masthead { text-align: center; gap: 22px; }
-            .identity-masthead img { width: 180px; margin: auto; }
-            .identity-masthead p { padding-left: 0; border-left: 0; margin-top: 6px; }
-            .technical-portrait { min-height: 0; aspect-ratio: 4 / 4.8; }
-            .technical-portrait::after { background: linear-gradient(0deg, #15120e, transparent 25%); }
-        }
+        .institutional-art-heading { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+        .institutional-full-art { display: block; width: min(100%, 1440px); height: auto; margin: 0 auto; }
+        .institutional-art-text { width: min(calc(100% - 32px), 830px); margin: 9px auto 0; color: #e0d5c5; }
+        .institutional-art-text summary { width: fit-content; margin: 0 auto; padding: 8px; cursor: pointer; color: #edc882; }
+        .institutional-art-text div { padding: 12px 0; line-height: 1.6; }
+        .institutional-art-text p + p, .institutional-art-text h3 { margin-top: 12px; }
     </style>
 </head>
 
@@ -330,33 +305,22 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     </div>
 
     <!-- Identidade e Valor -->
-    <section id="sobre" class="institutional-section" aria-labelledby="identidade-titulo">
-        <div class="container mx-auto px-6">
-            <div class="identity-masthead">
-                <img src="/assets/img/themis-logo-416.webp" width="416" height="416" loading="lazy" decoding="async" alt="Logotipo da THEMIS M.A Consultoria Forense">
-                <div>
-                    <h2 id="identidade-titulo">A Nossa <em>Identidade</em></h2>
-                    <p>Apoiando demandas com rigor metodológico e inteligência forense.</p>
-                </div>
+    <section id="sobre" class="institutional-art-section" aria-labelledby="sobre-titulo-arte">
+        <h2 id="sobre-titulo-arte" class="institutional-art-heading">A Nossa Identidade</h2>
+        <img class="institutional-full-art" src="/assets/img/identidade-institucional.webp"
+             alt="A Nossa Identidade da THEMIS M.A Consultoria Forense" width="1675" height="939" loading="lazy" decoding="async">
+        <details class="institutional-art-text">
+            <summary>Ler o texto da arte</summary>
+            <div>
+                <p>Apoiando demandas com rigor metodológico e inteligência forense.</p>
+                <h3>A Missão</h3>
+                <p>Oferecer análises técnicas fundamentadas para apoiar a advocacia em demandas de alta complexidade, com rigor metodológico e clareza.</p>
+                <h3>O Diferencial</h3>
+                <p>Suporte técnico de excelência que traduz dados complexos e volumosos em provas cristalinas e argumentos estratégicos decisivos para o juízo.</p>
+                <h3>Público-alvo</h3>
+                <p>Advogados e escritórios que necessitam de pareceres técnicos, auditorias profundas e cálculos rigorosos para fortalecer e blindar as suas demandas.</p>
             </div>
-            <div class="identity-cards">
-                <article class="identity-card">
-                    <div class="institutional-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/assets/icons.svg#target"></use></svg></div>
-                    <h3>A Missão</h3>
-                    <p>Oferecer análises técnicas fundamentadas para apoiar a advocacia em demandas de alta complexidade, com rigor metodológico e clareza.</p>
-                </article>
-                <article class="identity-card">
-                    <div class="institutional-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/assets/icons.svg#zap"></use></svg></div>
-                    <h3>O Diferencial</h3>
-                    <p>Suporte técnico de excelência que traduz dados complexos e volumosos em provas cristalinas e argumentos estratégicos decisivos para o juízo.</p>
-                </article>
-                <article class="identity-card">
-                    <div class="institutional-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/assets/icons.svg#briefcase"></use></svg></div>
-                    <h3>Público-alvo</h3>
-                    <p>Advogados e escritórios que necessitam de pareceres técnicos, auditorias profundas e cálculos rigorosos para fortalecer e blindar as suas demandas.</p>
-                </article>
-            </div>
-        </div>
+        </details>
     </section>
 
     <!-- Quando a THEMIS é acionada -->
@@ -587,26 +551,19 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     </section>
 
     <!-- Autoridade / Especialista -->
-    <section id="autoridade" class="institutional-section" aria-labelledby="diretoria-titulo">
-        <div class="container mx-auto px-6 max-w-6xl">
-            <div class="technical-layout">
-                <div class="technical-portrait">
-                    <img src="/assets/img/diretoria-tecnica.webp" width="1360" height="762" loading="lazy" decoding="async" alt="Retrato da especialista responsável pela Diretoria Técnica">
-                </div>
-                <div class="technical-copy">
-                    <p class="technical-label">Diretoria Técnica</p>
-                    <h2 id="diretoria-titulo"><em>Excelência</em> por trás dos <em>laudos</em></h2>
-                    <div class="technical-body">
-                        <p>Com uma atuação fundamentada na precisão científica e legal, a THEMIS M.A foi desenhada para preencher a lacuna de <strong>suporte pericial de alto nível</strong> exigido pela advocacia moderna.</p>
-                        <p>O nosso compromisso não é apenas entregar cálculos ou relatórios, mas sim construir <strong>teses robustas</strong> em conjunto com o advogado, garantindo total <strong>segurança jurídica</strong> em <strong>litígios complexos</strong>, auditorias preventivas e consultorias empresariais.</p>
-                    </div>
-                    <div class="technical-seal">
-                        <div class="institutional-icon"><svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="/assets/icons.svg#award"></use></svg></div>
-                        <div><h3>Perícia Forense Especializada</h3><p>Comprometimento com o rigor material</p></div>
-                    </div>
-                </div>
+    <section id="autoridade" class="institutional-art-section" aria-labelledby="autoridade-titulo-arte">
+        <h2 id="autoridade-titulo-arte" class="institutional-art-heading">Excelência por trás dos laudos</h2>
+        <img class="institutional-full-art" src="/assets/img/diretoria-institucional.webp"
+             alt="Diretoria Técnica da THEMIS M.A Consultoria Forense" width="1675" height="939" loading="lazy" decoding="async">
+        <details class="institutional-art-text">
+            <summary>Ler o texto da arte</summary>
+            <div>
+                <p>Com uma atuação fundamentada na precisão científica e legal, a THEMIS M.A foi desenhada para preencher a lacuna de <strong>suporte pericial de alto nível</strong> exigido pela advocacia moderna.</p>
+                <p>O nosso compromisso não é apenas entregar cálculos ou relatórios, mas sim construir <strong>teses robustas</strong> em conjunto com o advogado, garantindo total <strong>segurança jurídica</strong> em <strong>litígios complexos</strong>, auditorias preventivas e consultorias empresariais.</p>
+                <h3>Perícia Forense Especializada</h3>
+                <p>Comprometimento com o rigor material</p>
             </div>
-        </div>
+        </details>
     </section>
 
    <!-- Reconhecimento do Mercado -->
