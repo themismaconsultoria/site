@@ -209,12 +209,17 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             .banner-intro p { font-size: .95rem; }
         }
 
-        #sobre.institutional-art-section, #autoridade.institutional-art-section {
+        #sobre.institutional-art-section, #autoridade.institutional-art-section, #demandas.institutional-art-section {
             padding: clamp(20px, 3vw, 40px) 0;
             background: radial-gradient(ellipse at center, #191209, #100e0c 78%) !important;
         }
         .institutional-art-heading { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
         .institutional-full-art { display: block; width: min(100%, 1440px); height: auto; margin: 0 auto; }
+        .demandas-art {
+            mask-image: linear-gradient(to right, transparent, #000 1%, #000 99%, transparent),
+                        linear-gradient(to bottom, transparent, #000 1.3%, #000 97.5%, transparent);
+            mask-composite: intersect;
+        }
         .institutional-art-text { width: min(calc(100% - 32px), 830px); margin: 9px auto 0; color: #e0d5c5; }
         .institutional-art-text summary { width: fit-content; margin: 0 auto; padding: 8px; cursor: pointer; color: #edc882; }
         .institutional-art-text div { padding: 12px 0; line-height: 1.6; }
@@ -324,54 +329,33 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     </section>
 
     <!-- Quando a THEMIS é acionada -->
-    <section class="py-24 bg-slate-900 text-white relative overflow-hidden">
-        <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 opacity-95"></div>
-        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-amber-500/10 rounded-full blur-[100px]"></div>
-
-        <div class="container mx-auto px-6 relative z-10">
-            <div class="max-w-4xl mx-auto text-center mb-16">
-                <span class="text-amber-500 uppercase tracking-[0.2em] text-xs font-bold">Demandas Estratégicas</span>
-                <h2 class="text-4xl lg:text-5xl font-serif mt-6 mb-6">Quando contar com inteligência forense</h2>
-                <p class="text-slate-300 text-lg font-light">
-                    Estrutura técnica especializada para litígios de elevada complexidade jurídica, financeira, patrimonial e probatória.
-                </p>
+    <section id="demandas" class="institutional-art-section" aria-labelledby="demandas-titulo">
+        <h2 id="demandas-titulo" class="institutional-art-heading">Quando contar com inteligência forense</h2>
+        <img class="institutional-full-art demandas-art" src="/assets/img/demandas-estrategicas.webp"
+             alt="Demandas Estratégicas da THEMIS M.A Consultoria Forense" width="1675" height="939" loading="lazy" decoding="async">
+        <details class="institutional-art-text">
+            <summary>Ler o texto da arte</summary>
+            <div>
+                <p>Estrutura técnica especializada para litígios de elevada complexidade jurídica, financeira, patrimonial e probatória.</p>
+                <h3>Litígios Complexos</h3>
+                <p>Processos com elevado volume documental, provas técnicas e riscos patrimoniais relevantes.</p>
+                <h3>Auditoria Processual</h3>
+                <p>Identificação de nulidades, inconsistências técnicas e fragilidades probatórias estratégicas.</p>
+                <h3>Risco Patrimonial</h3>
+                <p>Investigação técnica patrimonial em demandas executivas, societárias, familiares e sucessórias.</p>
+                <h3>Estratégia Recursal</h3>
+                <p>Revisão técnica e estruturação de recursos complexos para tribunais estaduais, regionais e superiores.</p>
+                <h3>Riscos técnicos que podem comprometer litígios</h3>
+                <ul class="list-disc pl-6">
+                    <li>Fragilidade probatória técnica</li>
+                    <li>Cálculos inconsistentes</li>
+                    <li>Ausência de auditoria estratégica</li>
+                    <li>Estrutura recursal inadequada</li>
+                    <li>Inconsistências documentais invisíveis</li>
+                    <li>Riscos patrimoniais não identificados</li>
+                </ul>
             </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-white/5 border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-colors">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/20 flex items-center justify-center text-amber-400 mb-6"><i data-lucide="alert-triangle"></i></div>
-                    <h3 class="font-serif text-xl mb-4 text-amber-400">Litígios Complexos</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">Processos com elevado volume documental, provas técnicas e riscos patrimoniais relevantes.</p>
-                </div>
-                <div class="bg-white/5 border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-colors">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/20 flex items-center justify-center text-amber-400 mb-6"><i data-lucide="search-check"></i></div>
-                    <h3 class="font-serif text-xl mb-4 text-amber-400">Auditoria Processual</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">Identificação de nulidades, inconsistências técnicas e fragilidades probatórias estratégicas.</p>
-                </div>
-                <div class="bg-white/5 border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-colors">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/20 flex items-center justify-center text-amber-400 mb-6"><i data-lucide="landmark"></i></div>
-                    <h3 class="font-serif text-xl mb-4 text-amber-400">Risco Patrimonial</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">Investigação técnica patrimonial em demandas executivas, societárias, familiares e sucessórias.</p>
-                </div>
-                <div class="bg-white/5 border border-white/10 rounded-3xl p-8 hover:bg-white/10 transition-colors">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/20 flex items-center justify-center text-amber-400 mb-6"><i data-lucide="scale"></i></div>
-                    <h3 class="font-serif text-xl mb-4 text-amber-400">Estratégia Recursal</h3>
-                    <p class="text-slate-300 text-sm leading-relaxed">Revisão técnica e estruturação de recursos complexos para tribunais estaduais, regionais e superiores.</p>
-                </div>
-            </div>
-
-            <div class="bg-red-950/30 border border-red-500/20 rounded-3xl p-10 mt-12">
-                <h3 class="text-3xl font-serif text-white mb-6">Riscos técnicos que podem comprometer litígios</h3>
-                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5 text-slate-300 text-sm">
-                    <div>• Fragilidade probatória técnica</div>
-                    <div>• Cálculos inconsistentes</div>
-                    <div>• Ausência de auditoria estratégica</div>
-                    <div>• Estrutura recursal inadequada</div>
-                    <div>• Inconsistências documentais invisíveis</div>
-                    <div>• Riscos patrimoniais não identificados</div>
-                </div>
-            </div>
-        </div>
+        </details>
     </section>
 
     <!-- Áreas de Especialização -->
