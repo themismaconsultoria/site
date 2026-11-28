@@ -209,22 +209,11 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
             .banner-intro p { font-size: .95rem; }
         }
 
-        .diretoria-retrato img {
-            position: absolute;
-            top: -3%;
-            left: -7%;
-            width: 285%;
-            height: 106%;
-            max-width: none;
-            object-fit: cover;
-            object-position: left 13%;
-        }
-        .diretoria-retrato > div {
-            background: linear-gradient(90deg, transparent 75%, #1b1b1b);
-            pointer-events: none;
-        }
-        @media (max-width: 767px) {
-            .diretoria-retrato > div { background: linear-gradient(0deg, #1b1b1b, transparent 14%); }
+        .diretoria-arte { display: block; width: 100%; height: auto; }
+        .diretoria-titulo, .diretoria-texto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+        @media (max-width: 640px) {
+            .diretoria-texto { position: static; width: auto; height: auto; overflow: visible; clip-path: none; margin: 18px 0 0; color: #e0d5c5; line-height: 1.6; }
+            .diretoria-texto p + p { margin-top: 12px; }
         }
     </style>
 </head>
@@ -583,30 +572,19 @@ section [class*="text-amber-400"],section [class*="text-amber-500"]{color:#e0bd7
     </section>
 
     <!-- Autoridade / Especialista -->
-    <section id="autoridade" class="py-24 bg-white border-b border-slate-100">
+    <section id="autoridade" class="py-24 bg-white border-b border-slate-100" aria-labelledby="diretoria-titulo">
         <div class="container mx-auto px-6 max-w-6xl">
-            <div class="bg-slate-50 rounded-[3rem] shadow-lg border border-slate-100 overflow-hidden flex flex-col md:flex-row items-center">
-                <div class="w-full md:w-2/5 aspect-[4/5] md:aspect-auto md:h-auto self-stretch relative overflow-hidden diretoria-retrato">
-                    <img src="/assets/img/diretoria-tecnica.webp" alt="Retrato da especialista responsável pela Diretoria Técnica" width="1360" height="762" loading="lazy" decoding="async">
-                    <div class="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-slate-900/80 via-slate-900/20 to-transparent"></div>
-                </div>
-                <div class="md:w-3/5 p-10 md:p-16">
-                    <span class="text-amber-600 font-bold tracking-[0.2em] text-[10px] uppercase mb-3 block">Diretoria Técnica</span>
-                    <h2 class="text-3xl lg:text-4xl font-serif text-slate-900 mb-6">Excelência por trás dos laudos</h2>
-                    <p class="text-slate-600 leading-relaxed font-light mb-6">
+            <h2 id="diretoria-titulo" class="hero-banner-title diretoria-titulo">Excelência por trás dos laudos</h2>
+            <img src="/assets/img/diretoria-tecnica.webp" alt="Diretoria Técnica da THEMIS M.A, com o retrato da especialista e o destaque Perícia Forense Especializada." aria-describedby="diretoria-texto"
+                 width="1360" height="762" loading="lazy" decoding="async" class="diretoria-arte">
+            <div id="diretoria-texto" class="diretoria-texto">
+                <p>
                         Com uma atuação fundamentada na precisão científica e legal, a <strong>Themis M.A</strong> foi desenhada para preencher a lacuna de suporte pericial de alto nível exigido pela advocacia moderna.
                     </p>
-                    <p class="text-slate-600 leading-relaxed font-light mb-8">
+                <p>
                         O nosso compromisso não é apenas entregar cálculos ou relatórios, mas sim <strong>construir teses robustas em conjunto com o advogado</strong>, garantindo total segurança jurídica em litígios complexos, auditorias preventivas e consultorias empresariais.
                     </p>
-                    <div class="flex items-center gap-4 pt-6 border-t border-slate-200">
-                        <div class="w-12 h-12 bg-white shadow-sm border border-slate-100 rounded-full flex items-center justify-center text-amber-600"><svg class="w-6 h-6" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><use href="/assets/icons.svg#award"></use></svg></div>
-                        <div>
-                            <p class="font-bold text-sm text-slate-900">Perícia Forense Especializada</p>
-                            <p class="text-xs text-slate-500 font-light">Comprometimento com o rigor material</p>
-                        </div>
-                    </div>
-                </div>
+                <p><strong>Perícia Forense Especializada</strong><br>Comprometimento com o rigor material</p>
             </div>
         </div>
     </section>
